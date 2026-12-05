@@ -2,13 +2,13 @@
   "audit_report": "audit_report.json",
   "pending_review": 45,
   "editorial_notice": "Correspondência entre fontes é apenas temática e NÃO confirma factos. Títulos RSS não são redação original; apenas textos revistos manualmente têm aprovação editorial.",
-  "generated_at": "2026-12-05T00:51:15.313153+00:00",
+  "generated_at": "2026-12-05T08:56:44.333962+00:00",
   "news": [],
   "weather": {
     "location": "Lisboa",
-    "temperature_c": 10.3,
-    "description": "Parcialmente nublado",
-    "updated_at": "2026-12-05T00:51:15.312455+00:00",
+    "temperature_c": 9.4,
+    "description": "Predominantemente limpo",
+    "updated_at": "2026-12-05T08:56:44.333004+00:00",
     "source": "Open-Meteo"
   }
 }
