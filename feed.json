@@ -2,13 +2,13 @@
   "audit_report": "audit_report.json",
   "pending_review": 45,
   "editorial_notice": "Correspondência entre fontes é apenas temática e NÃO confirma factos. Títulos RSS não são redação original; apenas textos revistos manualmente têm aprovação editorial.",
-  "generated_at": "2026-12-08T04:58:23.862771+00:00",
+  "generated_at": "2026-12-08T16:33:16.754545+00:00",
   "news": [],
   "weather": {
     "location": "Lisboa",
-    "temperature_c": 10.7,
+    "temperature_c": 16.9,
     "description": "Céu limpo",
-    "updated_at": "2026-12-08T04:58:23.862014+00:00",
+    "updated_at": "2026-12-08T16:33:16.753579+00:00",
     "source": "Open-Meteo"
   }
 }
