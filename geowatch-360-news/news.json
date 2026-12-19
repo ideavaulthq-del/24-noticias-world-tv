@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-18T22:29:44.031900+00:00",
+  "updated_at": "2026-12-19T01:32:13.535847+00:00",
   "categories": {
     "world": [
-      {
-        "title": "World Aquatics cancela jogos da Rússia e altera calendário da Taça do Mundo de polo aquático - Diário de Viseu",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORFVleHd0ODhZVzR1ZkxEbkRac3dwLWxaVkJfVWdUbF9PWDE2MThGTDIyVko1WXAwNV82Tl9KZENzdFJxRmxJb2ZhRjBReHU3YnAzTVBfLThWZzdGMTI1WXg2UWZqcHBnZFRSZldwQ2VZWVU3Qm9EcGRHU1NSclpRekxwSFE3bVg1Mjl2Y01HMUt4YWUzeU96enJ3VTQ5RzI0S3pxYndRTUl4YlptdUtnYU9CcktYRkpDS1AxVV9JeU1TOTZNXzY5VVVwRQ?oc=5",
-        "source": "Diário de Viseu",
-        "date": "Fri, 18 Dec 2026 17:45:00 GMT"
-      },
       {
         "title": "World Travel Awards 2026: Portugal conquista 16 “Óscares” mundiais do turismo - Expresso",
         "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbXNranVWX0RaUUNNYUlMVVp3YWhWUU1rQngwQnp1eXh0d0pQRGhjYTRhWkRFUFRxYmZKQlFDX2E5REx0N3UzU1NkcVNRckVjRlVFTm42eXVjWUhsVG5yRTRLbFVtNm5relhPTGhqeHB1dXB5cGdqY3BwZjdsUFc3OGNMd0tPcWVHcEJQa2tfazktZk4yenJoc05GdzVpaTZoWjBxYmNhRDRxenZuT1gzVlJ5TDRiX3FobDJORFAyX0Q4eHJ1VGZnU0djVUtZNUl2MVRfZ3NGTGJSLTQzaVpBNA?oc=5",
         "source": "Expresso",
         "date": "Sun, 13 Dec 2026 09:24:36 GMT"
+      },
+      {
+        "title": "World Aquatics cancela jogos da Rússia e altera calendário da Taça do Mundo de polo aquático em Coimbra - Diário de Coimbra",
+        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOajVHMU9XNnpJMVFWenFOV3ZaUkU4RkxXOWZJTktjTTNLT2hNcF9OeXdINlNyMXh4emNwT1djQlRSaFpZQV9GUUwzNEJJLThQUmtzM0N1cFQxVmU0cXV3NTNwZHFPdzZtejhjc0lWWkZSRFRWZXBpZ2tLRERQc09jam5oTF9Ra081YnBWVU0zUlp5S1pfWU1XZmVXVnhjOHB3R0ljUXdOQnhfdG03bkQ1eHdqLTNFN1F3RVpYZXlwMUxtX1pDS0h0WXB4RUZPaVZhMkJDQnlndVZxcUJL?oc=5",
+        "source": "Diário de Coimbra",
+        "date": "Fri, 18 Dec 2026 16:08:00 GMT"
       },
       {
         "title": "João Almeida ao lado de Pogacar no Tour 2027 - Diário de Notícias",
@@ -57,10 +57,22 @@
         "date": "Fri, 18 Dec 2026 18:03:17 GMT"
       },
       {
+        "title": "Beach World Series: conheça o novo torneio internacional do vôlei de praia - Olympics",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRGdYOE0weGFvc3hxbmNIa1BmTkh0ejJuTU8yVi1fSS0yUHlJQTdLWF9RanVTVkJJeG82a3U4NkZ1aVJncF9ZMHFHV1A5N1FJbTdjZ2ZGQ3N6Tm8xSXlvX3htOFZzYmFZNGh1MGRVTjRqc2xzbGFFTGdRbHpsR1g0bGh6VkNvNHZIeTlnVURvNGZ6RFdIZjhhZy1mczVaa2FRTVU1cUc2YUE?oc=5",
+        "source": "Olympics",
+        "date": "Thu, 17 Dec 2026 16:05:00 GMT"
+      },
+      {
         "title": "Visão geral – BWS Dubai 2027/28 - Volleyball World",
         "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbnF6ZVlPa2F2dmxaaXo5MmV6THNWNjlQZVZKTUlQNnA4XzNJSEJHaHJhZmpObHBvamN1M3pKOTlRdGNyQmltcl9xMnpnd2d3SmxUM0xPSzhnOUhUTThfdk9RUlZWOGpLVGl1aGttaDA1eW4tSk9YVnVnWTdfTk1lYXBCRW9ldWxKSFdQZTlfRjBLODM2Y3RaSnZuc1NhZHhYbGdCdm83Sjl5YnJt?oc=5",
         "source": "Volleyball World",
         "date": "Wed, 16 Dec 2026 00:46:26 GMT"
+      },
+      {
+        "title": "Marta dreams of home World Cup glory and reveals what makes Brazil special to her - OneFootball",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWnlxcWViSkhmeHkzZ1dyaW9aWHRuc2RVMi1OMXJsa2tOMkItM19vaXlZRy0yU010M0ZoTE42Sm51bUNnOS0wS2xmNVJncElzTlp2Nm54X1lCTlZtdUM3YjJ6R2lwVURaQ1Bubk9WbUEtMmwtbW9GWUlfTmhWbDhSWU1oTkRKVERDSms2dkMzUkcwdEJZRkFpU2VJbkZjY1Z6c294R1Z2TWprNnJSa1EwbEZrcUVIQ1NOVHo5RTlJbEVmU2N5?oc=5",
+        "source": "OneFootball",
+        "date": "Fri, 18 Dec 2026 19:00:00 GMT"
       },
       {
         "title": "Códigos Dandy’s World para Dezembro 2026 - Eurogamer.pt",
@@ -75,22 +87,10 @@
         "date": "Tue, 15 Dec 2026 05:15:00 GMT"
       },
       {
-        "title": "World Liberty apoiada por Trump vai cobrir despesas legais de Justin Sun após revelação tardia nos Emirados Árabes Unidos - BeInCrypto",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBiVXB2SWFLUUhjT2hHcHI5bUtUTFl2SlRpYWhqNGVQTE12UDQxeHB3aG9Tbmp2ZDg5czJ2V1BRa1lFZUdYY1hXNHZQd0d3bE52X2oyT2VZVXR5ZGJTb2YzUTc3NWlKc0M3TFlVdnRFclJBMjJRTDlGRldON1ZQZw?oc=5",
-        "source": "BeInCrypto",
-        "date": "Fri, 18 Dec 2026 11:34:17 GMT"
-      },
-      {
         "title": "Atualização para a versão 1.9.0 de Mario Kart World – já disponível! - Nintendo",
         "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQTZ3SVhUVVlWYUNXNjNIODcybUJsYktvMWg1Tzc2dkd1UW9janMtS3V3M2RiaUNiSkVkVU9lbVczZWZWekUxZUFjcW5jMXA0R29uVGtvZFh4MExTQ1RvSXA0bk8yeUVwRkR2aWJ5czhxd09pV280NWpQUGJWVllBN1VIMExBRUhrSG1QOGhHRVFKQUo5dDYxcXQxQ1poZUlkd0pHbVo0a2pocDIxWEJXNHhBbFpucUw2RGVCVl9CWDV3eTJNY1FnMUk3SzhCUQ?oc=5",
         "source": "Nintendo",
         "date": "Wed, 25 Nov 2026 08:00:00 GMT"
-      },
-      {
-        "title": "Shirlen Nascimento conquista o bronze no primeiro dia do World Masters de Judô - ge",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcTNWV2hWMGxRT1VYMUNGYjZ5aUZYSEVOcEg3N0hKYmloSVctanBWaVNjWTFITVppaGRlTWw5S3FRWHUyd0V2RGoxWG5qT2RWRHNuTVN1LUJkNFd4VWtiZDlTZEV3STU2VFhlZndDY1hCbDRCYnFKdGh4VzhqNFJ1dGItMTFBMXRBc3ItaUNaODRfRFI4RTF0WXFkWWswSTRjSkpCaUhvRDY4UU9YWFBaLWxCa0ZzVmRIZzVCMUVpLU5ZM0F2QVZYRNIB1wFBVV95cUxQUFhrR0ZyR0NtVHRjWUJXQThMbDM0LTM0LTZlcWdZdEFObFcyV0l3YlQzRktaZklwMGhBSGFoa2hnSzUxQ08yNDRZRG0xamtsbTZra1VpSHZvbkRHX1c2R3k2RnY1dDV5RF9CRWQzYzNOMGNGeDVyNEFpeTlXMzJaYjZ1eW1NME91S1VvMlpaQWF4TlA3alNEUFVVbVFsUUFfSkpCZjFOcW1NTjQtWDRJQkVXVXNyanhqR0loQTkxbmVRdFdsck4yRFdnTS1ENkd5Z2xwV1hCcw?oc=5",
-        "source": "ge",
-        "date": "Fri, 18 Dec 2026 14:46:23 GMT"
       }
     ],
     "ukraine": [
@@ -110,7 +110,7 @@
         "title": "Ponte que liga Crimeia, anexada por Moscovo, ao território russo voltou a ser alvo de ataque ucraniano, levando à suspensão temporária do trânsito. Ponte já tinha sido atacada três vezes em novembro. - Facebook",
         "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZkdOOVg2ajBsdjVNeGRnLXloem0ydU8xTUZIUXN4Mk4ySUs5eWw5R0hId0FxR09ESVhBYzBkX1ZueWs3czNQdnRUNXh2clNBbmxPbC1URVhfTFc0S0JDMnBFQ0paYXJTUklFckFyRVBOejFRcFlCZWM4d2g2YVBuTlpqbzZHY0ZRM1pHVlJQbkY3NXJuYlJFS2RJQ3VtWkdoREU0NmNzRy1kQjU1cXhMbnhXWkdYSEo5VWJvd1Nsa0d3OG1uVV85VzVhNnBHZ1VwQm5VWkdjQzdHT3JZdnYxajNYX0d4QQ?oc=5",
         "source": "Facebook",
-        "date": "Fri, 18 Dec 2026 17:49:00 GMT"
+        "date": "Fri, 18 Dec 2026 23:50:27 GMT"
       },
       {
         "title": "Ukraine: Statement by the High Representative on behalf of the EU on Russia's continued attacks against civilians and civilian infrastructure in Ukraine - Council, European Union",
@@ -125,16 +125,16 @@
         "date": "Sun, 13 Dec 2026 08:18:27 GMT"
       },
       {
-        "title": "Rússia acusa forças ucranianas de novo ataque contra ponte da Crimeia - Diário de Notícias",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWGhSd3UtV0U3cGZieUZYXzJiaU9vTGxSWVp5VFlQMkE4NmdWVTZfVm1DSy1WbC1BZ2hJSHl3REdHbkFrcndfUS15eUUzSkNST25OVG9tR2Flb042V2tVQ2dFbmxkSGRIN25JVXFxbUg2Rld1bjNkVzNLWDhBSER5T2I5NDlISWQzYWs1MHBJNU1wcWtSV0VLOF9RaVpubU81?oc=5",
-        "source": "Diário de Notícias",
-        "date": "Fri, 18 Dec 2026 09:03:01 GMT"
-      },
-      {
         "title": "Zelensky acusa Trump de ficar \"do lado da Rússia\" - RTP",
         "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZzdQblVmOGZfR1M1OEkxRzRpbFQtRWNUZnM3d3NidThEbjcxVmNBb0c3UzFOWTNRd084ZTBzZTBMTno4aGtMb2ZkeEFHUzg5MTUxLThwNm9QX2ZtbGQ1UVN5Z3QtTHQzQnEyQno1ZzRmVTI0ejVZVVZkU0VPdFp6UXZFZHd2cGV4TXB0Qy1iR0xqTWJa?oc=5",
         "source": "RTP",
         "date": "Thu, 17 Dec 2026 14:04:14 GMT"
+      },
+      {
+        "title": "Rússia acusa forças ucranianas de novo ataque contra ponte da Crimeia - Diário de Notícias",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWGhSd3UtV0U3cGZieUZYXzJiaU9vTGxSWVp5VFlQMkE4NmdWVTZfVm1DSy1WbC1BZ2hJSHl3REdHbkFrcndfUS15eUUzSkNST25OVG9tR2Flb042V2tVQ2dFbmxkSGRIN25JVXFxbUg2Rld1bjNkVzNLWDhBSER5T2I5NDlISWQzYWs1MHBJNU1wcWtSV0VLOF9RaVpubU81?oc=5",
+        "source": "Diário de Notícias",
+        "date": "Fri, 18 Dec 2026 09:03:01 GMT"
       },
       {
         "title": "Ucrânia ataca novamente ponte que liga Crimeia à Rússia, e tráfego é suspenso, dizem autoridades - O GLOBO",
@@ -143,16 +143,16 @@
         "date": "Fri, 18 Dec 2026 08:51:54 GMT"
       },
       {
-        "title": "Ucrânia: Zelensky acusa Rússia de bloquear exportações de alimentos pelo mar Negro - Executive Digest",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbjNQMEJaNXVqa29XLU10ZHMxZlc3d0tYQU9RdFdOVFdxV2laaDM5aGRvOTZfdXJ0WWlYSmNQTHlkUEkya25mTmtybzdrZi1Ic3F1ZUtNYlYwWG5UVXZRZmJieTV6VHoyTU85Q1pXeFBVUkZlbWtaWmNlODdfN0NoS2dJX29HaFVGRDVLY2NaeWh2eFdDMmt4TDA3VmhyLUtDVk5FdlF1MXFob2pDb2JvZnY5eGg?oc=5",
-        "source": "Executive Digest",
-        "date": "Fri, 18 Dec 2026 06:06:00 GMT"
-      },
-      {
         "title": "Rússia e Ucrânia trocam 502 prisioneiros de cada lado em acordo mediado pelos EUA - Jornal do Comércio",
         "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPS24xZWE2MzI2aFQ1SkxNN1JpUVlBZVhuam9tQUVJS2RCNGtoZVFOdlFlMmZMQ1pvNTVvVHUzcFl3Z0VlX0dFalY2Mll6VVNkZVVhVXhmNDNNSGJzcEgtTVlaZlZNNlBuMFVMRXZtQ1RwQzJrZ0FueEh2Yl9wMGw3bjFtYkI2dEdaVEVxXzhRMFlKUGNsaldmWDdLMGFuZXBMWjNQRXAxMHRwLU12TGVRSzZiaThrWlhzWVctVEYzNWdyWTlrN0tEblhpeXI4RkJ2ck81MldReWViRDBlVDFveEFlTQ?oc=5",
         "source": "Jornal do Comércio",
         "date": "Wed, 16 Dec 2026 16:27:17 GMT"
+      },
+      {
+        "title": "Ucrânia: Zelensky acusa Rússia de bloquear exportações de alimentos pelo mar Negro - Executive Digest",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbjNQMEJaNXVqa29XLU10ZHMxZlc3d0tYQU9RdFdOVFdxV2laaDM5aGRvOTZfdXJ0WWlYSmNQTHlkUEkya25mTmtybzdrZi1Ic3F1ZUtNYlYwWG5UVXZRZmJieTV6VHoyTU85Q1pXeFBVUkZlbWtaWmNlODdfN0NoS2dJX29HaFVGRDVLY2NaeWh2eFdDMmt4TDA3VmhyLUtDVk5FdlF1MXFob2pDb2JvZnY5eGg?oc=5",
+        "source": "Executive Digest",
+        "date": "Fri, 18 Dec 2026 06:06:00 GMT"
       },
       {
         "title": "Rússia e Ucrânia preparam a maior troca de prisioneiros da guerra - Expresso",
@@ -211,16 +211,34 @@
         "date": "Fri, 18 Dec 2026 10:49:03 GMT"
       },
       {
+        "title": "Regras, integração e quem paga: o plano e as medidas para controlar a imigração em Portugal - CNN Portugal",
+        "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOZDVlU2F3bUpVNGdMTVFyQk1CMF9CLTZYdERIUDFCZmtZTTdhSk5wV1NUVGhtZV9WYVppT1BhM250TUROaWVXTzlqS3VyYzJvYnR3dkN6SEk4c21UMjNYYVlRRHFXUHZSUzYwMEpmZjMwczJCUUNjWmFXQ3UxcjFQdmdad3c1N0dWTmVFWnpzcTQ3ZmZOMjc3Nlo3cHdvVnV1NTlzWlBqNnhsbk1mWVhzcUx3MEdyT3MtNDJUTDF4aFRGRW5aQ2ZsTzBLRGhDempBb0R0OFJJMkd5M3FzVDc0ZGNfRlBNckpjcWZJOWlxMFVzU2J1b0ZVSTA3RXhGNGhvWUZaSG55TC1LdnlpRGVMc01uejBRdjR3UDc4TFZuRWdfMHFPbmR5UF9OMkdQRExYN0k0cmJ4OTY3d25nS3NiS190VDcwd1AycWVZ?oc=5",
+        "source": "CNN Portugal",
+        "date": "Fri, 18 Dec 2026 16:33:34 GMT"
+      },
+      {
+        "title": "\"Moderação\". Governo defende que Plano de Integração de Imigrantes distingue Portugal de países \"assustados\" - RTP",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNN1Zzb1BnbnlsT3ZObm9DNmdhSklXSUMxSFZPSjMtWmhLYUN6UW5sWnlTN3lhTkZRc3JtYmthUmZNNDlROWd0MHVpVGRVcy1TY29rbTk2SVlLRGlJMDk0a1ZlM2x0NS1EZHBaZzJNam5naDBaZ1pMMlAyX3hNaHQ0YktVNG1KcHFpVUF2THhYS0tYSlNpNFc2b0M0b1JBSEx6OE14aXNwREZPR2lWWWFZX2dZdUVQek5PWXZqYl82aGZjSDk0V3EtUUZ2Mk5mN1ZNUlNyZ1R3eEs4QkdDMGc?oc=5",
+        "source": "RTP",
+        "date": "Fri, 18 Dec 2026 13:03:42 GMT"
+      },
+      {
+        "title": "Sete em cada dez imigrantes já sofreram discriminação em Portugal - Expresso",
+        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxON0NtazdtbkJIOFV4c0tmZTFVNUF0QjdPbHBOMEJVUk5ETGZoSkRuSnhkcVlkR1FMcHZ1eDZxLUJMZDByT2RzeXE3bzNQa1EtalVZRXc2MmdRdzNyMWhQQjFCY2hRaUhWZEFsd1JZbGZVX3NiaVJyVHNGbkZOaFZfc2VSbXp2MnpEb2tidndoZEsxd0lGbHpLQ3lNMmRubl9NS0tGT01XLWhKYXdZMmFLNUZ4cnFtc29jUi04U0hlQy1fcEFTM3JNM1pJX1hoUFRRZUNCdjFVMWZxQUJYQlVNRW5IYkthWmdmLTdv?oc=5",
+        "source": "Expresso",
+        "date": "Sat, 19 Dec 2026 00:03:35 GMT"
+      },
+      {
         "title": "Os adversários de Benfica, Sporting e FC Porto na 4.ª eliminatória da Taça de Portugal - A Bola",
         "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUWVwLUZIM1JNUTluRFlreE83QVd5R0ZKcnBhaWtmTjlVOVhLVFlJZjBmbU9wUGpsNVpVSTJtdDBOck5vWXhpdWJKeFpVd2NVWlBMSUt6bWhtVERma2NuaVlUR1RQQnFlb09KakZ6SFVOYlB4ZHo4MjJ3Z1ZwdjRYNkh1Z1J6UWx4UkMzLVlzRGNjX1lMRWd6YndHeWo1UEZUQzBsMEhUc1g1OUNDRXdNQWFWYVQ4OXJLamRNUGp0UkxvTzV4YkZOd1FkR2VxTUE?oc=5",
         "source": "A Bola",
         "date": "Fri, 18 Dec 2026 15:59:00 GMT"
       },
       {
-        "title": "FC Porto – Sporting vão defrontar-se na Taça de Portugal - Renascença",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcFhxSVBMSDVqQ3lpa0c5VWtNVEFTVjcwSklGbHo5dXRFSFdScXJtTVVkX2Nob3oyczRHd3ZxcUpPaWJhTV9GZjBMWkc2NDlMWTR1RXM1NHR5TXJUY0xGQ21IWl9hc0hEbDk0c3BwTGdmZnB3YV9CcUctSWpwQ1k2ZE5jWXYzLVB1Qm8wWHJKa1U1QWNuVWNfcllhM1F4MkZaNzRTSmZLMmZ6akZSRFN5NldGZ3VWRnZSZjdRWlB5N3lGd9IBxwFBVV95cUxQNjRZWjlnUER1RnF3OFdfdUJHQU5hRURRZC1PQnU4VVJ4MmplUFRicm5EZnZpZWl2SUNPNG9uRDZoX0ZHelNlQW52VXBDZkNTX2JBSXBmaXlMT3NWSnVJSmd3SzQ1bS1adng0VVROY3NaQmp4TVRfQ0d3YXl6akpDNnRPYzg5VEN5VjdHZkZjZnpOZUhkZ0hCUWxSaVVFSEc0UWFrejcwUFpuRGVNcjlPd09yRllEZFM0T1pZaDBwQ2dKVVltNERB?oc=5",
-        "source": "Renascença",
-        "date": "Fri, 18 Dec 2026 15:55:00 GMT"
+        "title": "Taça de Portugal: Benfica visita AMSAC e Sporting o Lordelo na 4.ª eliminatória - Record",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZHotNGtyazAybGZyQUtUS0JadTVVRm0xcWxEdGtKNmxGUFFFSk9MVXhPd2pGcGtEREhEZnhJMVdZVzNreHdYNUZ0MWFUVHlpaUNTLUx1RF9wV1RnZF9uaUk2TS10cHlSOTRUdVVveFotcDBPXzRJU2NVaWFBbFJ0RTJrMG51UXJ3NEhTZ25SVFM0WVpFLWplVUQ4S3NPVGRqWFJMeUxvQzNiZU1HUWN4TUkya1pZZ0Y0V3lpc1FB?oc=5",
+        "source": "Record",
+        "date": "Sat, 19 Dec 2026 01:28:08 GMT"
       },
       {
         "title": "O Benfica A salvou o Benfica B na Taça de Portugal - Público",
@@ -229,10 +247,16 @@
         "date": "Thu, 17 Dec 2026 22:38:04 GMT"
       },
       {
-        "title": "Portugal contraria tendência de quebra da produtividade agrícola na União Europeia - XXV Governo Constitucional",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNUVXcWFoM2hUcVFkUm9hYXBUamh3TjFwUkZYSFByRUFtZkt2YWUwZndaYjMyQkx0aTVfMWVUY3N3T180VXRNeW91aTQ5b29pTjI4T3ZjV0xhR0I4a1dlSkI5czV6SmUxZDVQWjlnUG9mM18waGt6TWt5dTVOVG5aVzBWSXFwSzBHbldwNjJCOFEteGt0NkVUUFNfRGI2cl9LNDVTRmx2emY1UFhIaE12dlVzalpGSVlPMmRsMnI5MzVYclZmM0tpRlBqdFBSM2FB?oc=5",
-        "source": "XXV Governo Constitucional",
-        "date": "Fri, 18 Dec 2026 17:17:00 GMT"
+        "title": "Acidente com vários veículos faz dois mortos e corta parte da A1. Grande aparato no local - CNN Portugal",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOLUJ2THFKbFBIM1E4aWd5NjlRd1Q5LXFFODlheVZxZFJ5R011T0lJb0Y5STZnTVNJbWlWakdlYWMyVEN6SVp4QTN5TnFVQ1B0Y0pDcFNyblMtUktnaXc5ZUNEYURIVUx3UldiOHJ0djhzSzVOakJwSTBXSHJHUm5NSmtPd1p2UnFzdy1vM3JjenlrbElXZUxHY29lSkNQeEFZa0NDUG45dDZxeFh3Uk1Fam9RaUNmTTVPS1pLVV9kQlBDZloxeW9HcEZxTUpTTk9URld6RzR5MmVKS3Y5ZXc?oc=5",
+        "source": "CNN Portugal",
+        "date": "Fri, 18 Dec 2026 22:01:16 GMT"
+      },
+      {
+        "title": "Pobreza em Portugal. PR exige políticas públicas \"mais robustas\" - RTP",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNd184cDlLWU5PbWVKWTdCZ2RkOENKOTUzU2laNVIwWlkxYzZza1A1ay0ybVV0YU92M3lIOFFvc0IzS2ZhTzQwd3J5alJPbWs5QUxsejl4anNfaUtBSE9PVF8zV0daR2p3YlZod0NkQ2JuNzdsQkhKZ1lDQkY1aGo4cWVsdXNQUEpSMGE1MlBkWkhNdUlOeWJrdUNXNTNxeGs4cWhQQk9hOVlRUlE?oc=5",
+        "source": "RTP",
+        "date": "Fri, 18 Dec 2026 21:33:50 GMT"
       },
       {
         "title": "Portugal recebeu 81 milhões para eficiência energética de edifícios - Idealista",
@@ -241,40 +265,16 @@
         "date": "Fri, 18 Dec 2026 12:22:19 GMT"
       },
       {
-        "title": "\"Vamos ficar ainda melhor do que prevíamos antes de sabermos das tempestades e das guerras. Portugal é um país notável\" - TSF",
-        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNalpvUlR5U1hGUE00RnRvNTBvbzMtMG9tWVkzY0lGRTREaWZSQUlFcnFYSVVIQzhmYXVVSS1KVjZBT1owcl82NnNoYW02NEJsRDRPSTU2QTM4T0VZSmFVSkJjbERiYVRLbnU1TjAyMERLcnVqNy15SE1TQkRNaVo0dnJRYmN5cnpNUHBlYVVwOWYzSFhrUlFsd3JEM3o0ZC02WHBMMy1lRzBSV0NsLV9pOHg0OC1wU204aDNkMU45SC1jUEhZMDNfYUloSmxVdWtGY1pSS3lsQXpxaWVja3NmTV9NWnhjbjNmdXFZcUlQMWtzd9IB4gFBVV95cUxPc01pRjRPWjQ3NVdlX3NYU2RCVWV3NU45bUEzM0ZyeFQtaEYzUUNBU2JuZ1Z5V2ZwVHRPdllOU015d3dQc0d1U3hhem1tdV9Oc2JqenMwb3NoMzN6M2FXd0RndnRSSUJwRGJ6UWZYZ01lU3lsTnc0ZkRLRl8wZlV3MmdPTU4tbVJIQXlSclF0MG9ncEdJS21NRG9CYkZ5aXRSQ2R0d0tBRWs5TjZfMXdUTFpmbkRzOXZKX0tyWE1TajNhU2hBd0FUcDZXNktuZ3VndzU1OGtjd3FWZTc5cHc5VGtn?oc=5",
-        "source": "TSF",
-        "date": "Fri, 18 Dec 2026 12:53:00 GMT"
+        "title": "Planta carnívora extinta na Europa é descoberta em Portugal por investigadores de Coimbra - SÁBADO",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNTJqRnlBaGlYT0NfczlqYXpldTRJUndkVG1kRWhpd21Nam5FVEVXVXpKSVV2TUVwT2U0WDFvT3RpMk5jVW1MNGE0MUh3SDNjbjRMTGZQaXM0RGh6QWpER2g2TjBKSWUxM3pMa1NNRW5Ub0VxLTFEUUQtc0JMaVJtWGZ5LUxDdmVoWl9PeVR1VENLTTFHQ3lCS2M4SC1PV0ZjNWNCdnZuR2NMRUdPdmgzU1NXV2twRzFtNUh1MzVwOWFIbjdCOU1pWlRpdmE4Y1lI?oc=5",
+        "source": "SÁBADO",
+        "date": "Fri, 18 Dec 2026 07:00:00 GMT"
       },
       {
         "title": "Depois de Portugal, Roberto Martínez vai passar a ser o selecionador de um outro país - SIC",
         "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdXFnbllRd1d4Q2NtdDd1d3NEckYtd0RyMG05OE1mUXJSM0hPMXRFMEZHY1k5WDFaWFRZZkoyZ3BTY0lhTWR3VWtPVlEycEZJeWlQNU5QSERFa1lucjdSVXdtaUhONS1QeTE1YTItSHViVVgxNUlvOHIwQkhTQ2RHWlJheDBzWFhLcUo5NnZCVXNmQ3FEQVRKX2UzblJ1Z1dCWUpyQ0dWOG5Ed3hTdlpWZUlsY1hjRUVxb0tESXQwUEZXazFMUkp4a2RBejFtanNSSzhhUEFMTQ?oc=5",
         "source": "SIC",
         "date": "Fri, 18 Dec 2026 16:25:08 GMT"
-      },
-      {
-        "title": "Volte-face: depois de Portugal, eis o novo desafio de Roberto Martínez - A Bola",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYWJGQVJ4aUYxdHRzYWlOR1NlSEs5bFg2cmdNMFhiR1d5YlNSbjk5T3J4Vmx3c3Y0SmFMclhNUXZnOFNBSDlHNm81dHNNTUJxck53ampsOGxXdGRsTEh5TE5hcnVpelpuVHY0dHg2WEVIbG1neG04LWVKcF8wRmNjc0I5VmlNMzZiTkVXanRfNmNYU1h2RWlYTWQwSGNrY0FRUlZpWHgxU09BelhrSFNnRTU0OXVBYXdzWlE?oc=5",
-        "source": "A Bola",
-        "date": "Fri, 18 Dec 2026 15:33:00 GMT"
-      },
-      {
-        "title": "Volte-face no futuro de Roberto Martínez: ex-selecionador de Portugal a caminho dos Estados Unidos - SAPO",
-        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUzZLS183amRnalpfS1RYV05ab1U5Tk9COU1yeFh5ak1CbTI4akJkeExRWWJyejV2S1BFZ0R3WDBRc3Fhd0VyNkVEM05hdFh0X0QzTGRjZm1OTS1qTjFMTHdDVFo1YUxpTVF3eHdVVm80OVFoSjZTMkRwcTlnV2ZpYTQ1bEFvVlo2ck9HalpadHJiVGgyUF9GdU1OQTFGMDZxNmV5TzRUT2w1U2xVWFFXZldHMFdKT2tnOHNaUFp0OFdTRjExS1dERTRwMG9sX1M2alBIZ1h6bE1JTmVBUVE?oc=5",
-        "source": "SAPO",
-        "date": "Fri, 18 Dec 2026 14:40:00 GMT"
-      },
-      {
-        "title": "Planta carnívora extinta na Europa é descoberta em Portugal por investigadores de Coimbra - SÁBADO",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNTJqRnlBaGlYT0NfczlqYXpldTRJUndkVG1kRWhpd21Nam5FVEVXVXpKSVV2TUVwT2U0WDFvT3RpMk5jVW1MNGE0MUh3SDNjbjRMTGZQaXM0RGh6QWpER2g2TjBKSWUxM3pMa1NNRW5Ub0VxLTFEUUQtc0JMaVJtWGZ5LUxDdmVoWl9PeVR1VENLTTFHQ3lCS2M4SC1PV0ZjNWNCdnZuR2NMRUdPdmgzU1NXV2twRzFtNUh1MzVwOWFIbjdCOU1pWlRpdmE4Y1lI?oc=5",
-        "source": "SÁBADO",
-        "date": "Fri, 18 Dec 2026 07:03:08 GMT"
-      },
-      {
-        "title": "Portugal expulsou equipa de polo aquático feminino da Rússia - O Jogo",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYmhRWFdjTkhwWUo4TnB4VzR2RkJuQUNJMThkYkIycXF0R2lSZ25ZTnRodlN6YUpPOU5WWVV1QTJ1d0R0QUZNLTJjRzFWWmpMTk81VktEelpsYjRoYmlfWG1XRXVtRFhmd3B6RGpTcWl2amtDY2ZJVVRHbWVpdGJsN0hjOTlfY1psNG04cW9pcmNFYUozZjRQc3JtZ1dUZ1dIZHU2bFJkWlNqLWVpS3c?oc=5",
-        "source": "O Jogo",
-        "date": "Fri, 18 Dec 2026 21:11:00 GMT"
       }
     ],
     "economy": [
