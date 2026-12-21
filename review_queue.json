@@ -1,6 +1,45 @@
 {
-  "generated_at": "2026-12-20T22:44:30.513176+00:00",
+  "generated_at": "2026-12-21T01:58:00.261923+00:00",
   "articles": [
+    {
+      "id": "30b5b3b390a8e19bc89c",
+      "title": "01h Multiplicam-se os pedidos de esclarecimento ao Governo e à PJ",
+      "original_title": "01h Multiplicam-se os pedidos de esclarecimento ao Governo e à PJ",
+      "summary": "Informação divulgada por RTP Notícias. Consulte a publicação original para conhecer os detalhes e o contexto.",
+      "source": "RTP Notícias",
+      "category": "Portugal",
+      "published_at": "2026-12-21T01:23:02+00:00",
+      "article_url": "https://www.rtp.pt/noticias/noticiario-antena1/01h-multiplicam-se-os-pedidos-de-esclarecimento-ao-governo-e-a-pj_a1_1787000",
+      "image_url": "",
+      "verification_status": "fonte_unica",
+      "editorial_status": "titulo_normalizado"
+    },
+    {
+      "id": "cc5858a50716af8a1905",
+      "title": "00h Mais um navio de carga atingido no Estreito de Ormuz",
+      "original_title": "00h Mais um navio de carga atingido no Estreito de Ormuz.",
+      "summary": "Informação divulgada por RTP Notícias. Consulte a publicação original para conhecer os detalhes e o contexto.",
+      "source": "RTP Notícias",
+      "category": "Portugal",
+      "published_at": "2026-12-21T00:19:02+00:00",
+      "article_url": "https://www.rtp.pt/noticias/noticiario-antena1/00h-mais-um-navio-de-carga-atingido-no-estreito-de-ormuz_a1_1786998",
+      "image_url": "",
+      "verification_status": "fonte_unica",
+      "editorial_status": "titulo_normalizado"
+    },
+    {
+      "id": "7b75f018ae9f4ecba1b3",
+      "title": "23h Aumenta a pressão sobre o Governo e a Polícia Judiciária",
+      "original_title": "23h Aumenta a pressão sobre o Governo e a Polícia Judiciária",
+      "summary": "Informação divulgada por RTP Notícias. Consulte a publicação original para conhecer os detalhes e o contexto.",
+      "source": "RTP Notícias",
+      "category": "Portugal",
+      "published_at": "2026-12-20T23:13:02+00:00",
+      "article_url": "https://www.rtp.pt/noticias/noticiario-antena1/23h-aumenta-a-pressao-sobre-o-governo-e-a-policia-judiciaria_a1_1786997",
+      "image_url": "",
+      "verification_status": "fonte_unica",
+      "editorial_status": "titulo_normalizado"
+    },
     {
       "id": "7220b5e17457a52fcdcb",
       "title": "Real Madrid, de José Mourinho, vence Deportivo com ‘bis’ e assistência de Kylian Mbappé",
@@ -48,7 +87,7 @@
       "source": "RTP Notícias",
       "category": "Portugal",
       "published_at": "2026-12-20T22:14:20+00:00",
-      "article_url": "https://www.rtp.pt/noticias/benfica/benfica-faz-dobradinha-nos-nacionais-de-piscina-curta_d1786991",
+      "article_url": "https://www.rtp.pt/noticias/natacao/benfica-faz-dobradinha-nos-nacionais-de-piscina-curta_d1786991",
       "image_url": "",
       "verification_status": "fonte_unica",
       "editorial_status": "titulo_normalizado"
@@ -296,45 +335,6 @@
       "category": "Portugal",
       "published_at": "2026-12-20T20:22:54+00:00",
       "article_url": "https://www.rtp.pt/noticias/pais/autor-de-ciberataque-a-protecao-civil-dos-acores-sera-o-mesmo-que-atacou-portal-da-justica_v1786970",
-      "image_url": "",
-      "verification_status": "fonte_unica",
-      "editorial_status": "titulo_normalizado"
-    },
-    {
-      "id": "c8e45ec7de89b1112afc",
-      "title": "Tráfico de cocaína. Nunca houve tantas lanchas rápidas a chegar à costa",
-      "original_title": "Tráfico de cocaína. Nunca houve tantas lanchas rápidas a chegar à costa",
-      "summary": "Informação divulgada por RTP Notícias. Consulte a publicação original para conhecer os detalhes e o contexto.",
-      "source": "RTP Notícias",
-      "category": "Portugal",
-      "published_at": "2026-12-20T20:22:48+00:00",
-      "article_url": "https://www.rtp.pt/noticias/pais/trafico-de-cocaina-nunca-houve-tantas-lanchas-rapidas-a-chegar-a-costa_v1786969",
-      "image_url": "",
-      "verification_status": "fonte_unica",
-      "editorial_status": "titulo_normalizado"
-    },
-    {
-      "id": "3baa9da64fa2c2a37c3d",
-      "title": "Houve mais de 500 acidentes nas estradas em apenas dois dias",
-      "original_title": "Houve mais de 500 acidentes nas estradas em apenas dois dias",
-      "summary": "Informação divulgada por RTP Notícias. Consulte a publicação original para conhecer os detalhes e o contexto.",
-      "source": "RTP Notícias",
-      "category": "Portugal",
-      "published_at": "2026-12-20T20:19:48+00:00",
-      "article_url": "https://www.rtp.pt/noticias/pais/houve-mais-de-500-acidentes-nas-estradas-em-apenas-dois-dias_v1786966",
-      "image_url": "",
-      "verification_status": "fonte_unica",
-      "editorial_status": "titulo_normalizado"
-    },
-    {
-      "id": "ca3e01fceb85d96c40d9",
-      "title": "Tempestade Diane. Dois surfistas tiveram de ser resgatados do mar",
-      "original_title": "Tempestade Diane. Dois surfistas tiveram de ser resgatados do mar",
-      "summary": "Informação divulgada por RTP Notícias. Consulte a publicação original para conhecer os detalhes e o contexto.",
-      "source": "RTP Notícias",
-      "category": "Portugal",
-      "published_at": "2026-12-20T20:16:48+00:00",
-      "article_url": "https://www.rtp.pt/noticias/pais/tempestade-diane-dois-surfistas-tiveram-de-ser-resgatados-do-mar_v1786965",
       "image_url": "",
       "verification_status": "fonte_unica",
       "editorial_status": "titulo_normalizado"
