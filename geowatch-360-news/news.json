@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-22T10:12:45.915240+00:00",
+  "updated_at": "2026-12-22T17:33:36.752704+00:00",
   "categories": {
     "world": [
-      {
-        "title": "Ver Miraculous World: As Aventuras de Ladybug em Londres - A Corrida Contra o Tempo - Netflix",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40bmxFM0hCRFdLYlB2dHAwVGhIYTV5clQwYXRjbU9iSjF0bU4wSzFOcDhGZlNfR01vODNlMUVNbDdFTm5uMVZSV3kzVDMzSU9SRllB?oc=5",
-        "source": "Netflix",
-        "date": "Tue, 22 Dec 2026 02:38:37 GMT"
-      },
       {
         "title": "Hexagon World Series 2027: Claudia Fernández, Alejandra Alonso, Javi Garrido e Juani De Pascual reunidos no Eleven Eleven - Padel Magazine",
         "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcHdxTzFieU1XY2RQdlB3Qm5peUlNRU1CcXE3RzlXcEZ2UXVwOHNZX3Q1aFE1ZXQxRHFWREdId3c1aXFSbkRINFFGd180eS1uQnRFbTRYbTdtNklaWHFzcUJPNlNfRjhuTzgySEhCVkVKTEJSZ05nT2c5YzZTWTBfdE03QWdNbEdsVUlTekFBalE2ZVFMMHNvNE92WDNBa2d1bUJiWVNjWFRIVmQ0S1FrRExGTFR1ajMzenBVYzJvWGk2RlJKXzItSUdjYWFXQTZncGNpb1ZPaXV0aDN5N0R3?oc=5",
         "source": "Padel Magazine",
         "date": "Tue, 22 Dec 2026 08:16:14 GMT"
+      },
+      {
+        "title": "Ver Miraculous World: As Aventuras de Ladybug em Londres - A Corrida Contra o Tempo - Netflix",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40bmxFM0hCRFdLYlB2dHAwVGhIYTV5clQwYXRjbU9iSjF0bU4wSzFOcDhGZlNfR01vODNlMUVNbDdFTm5uMVZSV3kzVDMzSU9SRllB?oc=5",
+        "source": "Netflix",
+        "date": "Tue, 22 Dec 2026 02:38:37 GMT"
       },
       {
         "title": "Chenxiang Miao vence WPT World Championship e leva $2.018.000 - PokerNews",
@@ -33,6 +33,24 @@
         "date": "Sat, 19 Dec 2026 13:28:25 GMT"
       },
       {
+        "title": "WoW Forever: Blizzard diz que não há planos para o WoW Token - IGN Portugal",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUDdJOU1KaU81UEgxNmN2bllrdFBVX3NDWDROUmxUdGhoMDFpUE1aN1NYQXpKZ3FtV3BsRUxLWVQ3V2NVQjNmOGZIUEVMX0NOUjE4QWJySU9ZcHlIUU1mSUtkZExjeVVERmkwTmNyQlprZDBOTzJ1N254VjZrazBvOEZLQWxSRjhhRzY3aTU1M3lYTVg4YlhRMU5fb18yaTZVM2hnZHFPSVB3V0xJSURFUw?oc=5",
+        "source": "IGN Portugal",
+        "date": "Tue, 22 Dec 2026 10:38:53 GMT"
+      },
+      {
+        "title": "‘Jumanji: Open World’ Review: The Fifth ‘Jumanji’ Movie Replays the Body-Swap Hijinks of the Previous Two Films, to More Frivolously Empty Effect - IMDb",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVV1g5NVhMS2NfUDNsdmtlX2pCaFdEXzFLZlVEbmdycnliS2IzdF9rcHlvaExpc2ZYeTd6QkQ1Y0RPdnZibjV6aUdfaHg0cHA4d1NjenNnblFZUWMweUNuQlgzSU96NHVPaUE?oc=5",
+        "source": "IMDb",
+        "date": "Tue, 22 Dec 2026 15:13:39 GMT"
+      },
+      {
+        "title": "World Bike Tour completa doze edições - Municipio de Lisboa",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdUdGcG5LRlBBN3NwNVk3a3FPdmpNbVNBbG9fZVAxUkhyNUNVNEtSUnU4ZkV1N3VlYm54LXZSUkxRTkJnNkNPZTBYbU1oSk93SV9vMUpsaW1FMlZ4LVppaEV1LUEtVHllMFAyeWFzVE93MDR2bUpxT3VwSnFJQlJtOGpnZkIzLXBLZGlHc3NUMVhWUnRfcFE?oc=5",
+        "source": "Municipio de Lisboa",
+        "date": "Thu, 17 Dec 2026 12:06:51 GMT"
+      },
+      {
         "title": "Canada vs Germany – VNL 2026 - Volleyball World",
         "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM0NTaVlPcGE4YzNUSkxrbEluLUtGZFZuTDREbXI1aE1EVkpVUEVna2ptYlFqMVNVVk5qbnlkQ1RXMHkwWnhuVjRMN2NTZzJucDhnU01WY3hkdU0yLUZtSTFza29pWEZtSDlZR2JETWlUNHNncVFTaWdfdVNxWm5PYTJJNUZaUk1KQUhLQWJiSWdkSnU4V3JtUzg5anpIeC0xcU03SFhR?oc=5",
         "source": "Volleyball World",
@@ -45,52 +63,34 @@
         "date": "Tue, 22 Dec 2026 00:44:00 GMT"
       },
       {
-        "title": "World Bike Tour completa doze edições - Municipio de Lisboa",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdUdGcG5LRlBBN3NwNVk3a3FPdmpNbVNBbG9fZVAxUkhyNUNVNEtSUnU4ZkV1N3VlYm54LXZSUkxRTkJnNkNPZTBYbU1oSk93SV9vMUpsaW1FMlZ4LVppaEV1LUEtVHllMFAyeWFzVE93MDR2bUpxT3VwSnFJQlJtOGpnZkIzLXBLZGlHc3NUMVhWUnRfcFE?oc=5",
-        "source": "Municipio de Lisboa",
-        "date": "Thu, 17 Dec 2026 12:06:51 GMT"
-      },
-      {
-        "title": "Justin Sun leva ação contra World Liberty ao tribunal estadual da Califórnia - CoinMarketCap",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSjJ6RmdpcTdzS01DVjB0eUQxYl8wVnpUUWN5cUduYTNsem4yNEJBbnd2a3lscWw4V1N4MjZIeVFiX1FSZjc0UlV5Y0RreGxSR1pOUVNlMWdIY2JrNXF5Vll3bV9nYmJpcjk2bjAwOExHcGh6ZzV0RFRGNHlrM1A4RlFRbjlPMmRlY1FhWW1LTlFXSUxDb1RZMXJxSDZvM2s?oc=5",
-        "source": "CoinMarketCap",
-        "date": "Mon, 21 Dec 2026 20:31:46 GMT"
-      },
-      {
-        "title": "As recentes suspensões do Aquatics Integrity Unit da World Aquatics - Best Swimming",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb0ZfNGZ2WFZmSWpjWldWMmx5VHJWOUVmVElQNEpRVDYyamhDV0UwdHEzVDdZR1RCT0VVOEY3MTJTTmthZl95aXljWU9URVZTemV6eGU0M09HNHdTdzNiTW9WZDI3OWcyX3dyYUFEODBTczRMZmhtLWpEcmlwU3lIQjF6d2pkYk0taVNWTVFqcW8xMGh2c2ZMUzltNHpPRTR0aVF2YXd6Nm5DSDJpUWFLTFlNbi1OdXM?oc=5",
-        "source": "Best Swimming",
-        "date": "Mon, 21 Dec 2026 16:07:21 GMT"
-      },
-      {
         "title": "Gran Turismo World Series de 2026 | World Finals | Trailer - gran-turismo.com",
         "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVTZjVkdIZk04UzB0VktBSkFORkI0LU5xdEppWnFEWE0wVjhQdW55cXFqcGxmOHhIQnlzdXZKUWVySUpVNDl1cHN5SXdENmxVUEZjOHlSeWc5WlRXbWVVbHcyUTVoNUc0dmZRaUtlS0JmS3NfRTFzak5XZk5EWUxIZW1B?oc=5",
         "source": "gran-turismo.com",
         "date": "Sat, 19 Dec 2026 18:17:33 GMT"
       },
       {
-        "title": "Germany vs France – VNL 2026 - Volleyball World",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONnRQaEE4SXZETHZPRkZiaTAzNUxnejZ1Y0hyTkNkOGNFNFNzQUZWWkpERnRNeHlIckZwemdOWm8yQ2FHTnJrYVVkX1pQODl6WnZmcjVva2xpQVJaZE5kMU5fTWFsYVE3QUFLekI2aFZoUDhRc0VaV0psOFlvOEdXclV5ak5QeVNoWHV4OXV6TlloaEpOMzlIWF9vR3pTQkJUYXR5cGNB?oc=5",
-        "source": "Volleyball World",
-        "date": "Mon, 21 Dec 2026 16:30:56 GMT"
+        "title": "Atualização para a versão 1.9.0 de Mario Kart World – já disponível! - Nintendo",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQTZ3SVhUVVlWYUNXNjNIODcybUJsYktvMWg1Tzc2dkd1UW9janMtS3V3M2RiaUNiSkVkVU9lbVczZWZWekUxZUFjcW5jMXA0R29uVGtvZFh4MExTQ1RvSXA0bk8yeUVwRkR2aWJ5czhxd09pV280NWpQUGJWVllBN1VIMExBRUhrSG1QOGhHRVFKQUo5dDYxcXQxQ1poZUlkd0pHbVo0a2pocDIxWEJXNHhBbFpucUw2RGVCVl9CWDV3eTJNY1FnMUk3SzhCUQ?oc=5",
+        "source": "Nintendo",
+        "date": "Wed, 25 Nov 2026 08:00:00 GMT"
       },
       {
-        "title": "Germany vs United States – VNL 2026 - Volleyball World",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONWtVSlEzWk9lTW9XYU50YkNKc0xnVk5sZzdQRXpPWTEyNmZORnV5cE01TjhyMFNfdkFKSDRPMHpsT2w4WG1lNUJuNjdSS1FuM1JQV01TeURDUUlzclFIZTdISW1Za1ltTmtvcDBBbnpNYi1acXBkRDg4dVN5a2VWaUVUa3JhXzVZM3YzTHI3dGdEREI3WXllNno1N25LakpLb1NGOFZR?oc=5",
-        "source": "Volleyball World",
-        "date": "Mon, 21 Dec 2026 18:57:10 GMT"
+        "title": "‘Jumanji: Open World’ Review: It’s Game Over for This Creatively Uninspired Action-Comedy Series - IMDb",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56NTJSZzBJcVBLNVVfN1Y4dmlxVmt2Sjh6MzdCdkFjQ3BCTzdjVXRaSHFCdmV6TmlCSTN5MmIxWTlfcExrX2pLNjdFM1B6M1FPZTRJZEJnYlFMUThYX1FZeWdpT3J6Q1ZtaEE?oc=5",
+        "source": "IMDb",
+        "date": "Tue, 22 Dec 2026 14:31:48 GMT"
       },
       {
-        "title": "United States vs Japan – VNL 2026 - Volleyball World",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNkhlUlludmVDcjI2bnB2bkwtaFJpSFBsWkMzZmdoR2dZaWpEd1U3Z25IVDNidllDVGJud3luLVpSMTJCMHlyWHM4RGxEWGk2SDFzclhCVTFiNDMyeVpWNi1kbmFrd1RzR1B1YXpURHdkUUhoQ0tIYXBybmg4WS04SWw2em9PbGNvVndYTUFqbjhZOXlxNDlsbi1BbWdnZUlfNTdXbGJB?oc=5",
-        "source": "Volleyball World",
-        "date": "Mon, 21 Dec 2026 18:57:04 GMT"
+        "title": "‘Jumanji: Open World’ Review: Video Game Movie Loses the Franchise’s Winning Formula - IMDb",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwd1JkNlZSczNfVE9WcGZiZ2UxTER6THdWNXIyR1FFMEpCdnhmM3F0el9JVFdOR0xraDVHWXpGSVpzVlJwdFM1T3ZNUDJaeFV5RFp4Tmt6bjlrU3RINVEtejY5TkNnTHo3dGc?oc=5",
+        "source": "IMDb",
+        "date": "Tue, 22 Dec 2026 15:16:17 GMT"
       },
       {
-        "title": "Türkiye vs United States – VNL 2026 - Volleyball World",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYlN3UHFWZUVQelo2aFRJeTFsRm5Ba0VrRTRMbWhaSkhpd093NDFza2NNeVVhcm4wQ3c5UGlHSGZLczBmQWxLTU1CY2lxWnE5U1AxWFZjcnR2VVBwcWstSlJmTmJPQXBTU2d6UW55V25JczRndXR5Y3UxeXpxclAzMkhGd1RHTGQ2M1Z5U2pnYTNINFNlRGItWlhvbkhHUmVwZzRKdVV3?oc=5",
+        "title": "Aluron CMC Warta Zawiercie (POL) vs Vôlei Renata (BRA) – Men's Club World Champs 2026 - Volleyball World",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc1JvaktyRER0QkdsN1loZEplQ1pZUnFieDEyLUxfal92VXNYUERnZURxUGpPbnNtOC1aTG43N3lWUXB2UTlpcTVJOC1MYk5qM0NRZUlDVFY1Mkx3c0pOckN6cm9YZ2I2X1FIUVB4VFJmVENnUjVvTVIzc0FlNXgwQlZQQmlLQlBPczB1aFFMeU1sWEZvU1BfWGhyS3hjRFpJajJPN0VrX2pBeXFjR2c?oc=5",
         "source": "Volleyball World",
-        "date": "Mon, 21 Dec 2026 16:32:47 GMT"
+        "date": "Thu, 17 Dec 2026 21:50:48 GMT"
       }
     ],
     "ukraine": [
@@ -101,10 +101,10 @@
         "date": "Fri, 18 Dec 2026 12:23:58 GMT"
       },
       {
-        "title": "'Não passou pela minha cabeça ir embora': diz esposa de veterano de guerra ucraniano que perdeu as pernas e braço esquerdo - O GLOBO",
-        "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQdDNFRExZbzNlVnduaXlJMUxCbFJhaDI5b0pkd3ZRRFNOUkR0c2p2dkc2ZnhlQjRuWmVhVEZXNXFXdHdFUDNOM3VObjdSdTltSFdRWm5SLVltQ243SVEwa1liNS1uMEM3NV9VaXRfeG50LVoyWW9LYUZoclpLRWJSbjFzSFVVTTRKMmlZN0pHVE5neEtZdjdpRWdUcUlwSThldzZpQVd3NW05dXhOSjVsaXczZTA0YnVOcVFRVXdxYVhSMjRrNWxxNEpBMFRfMGFPYmJiVTZoZFUxRlZEY1k0QUlSdldjRkc1amZEOW9UUVVxcnFXUFhtbWswWllXT1JrLTlhWXNn0gGUAkFVX3lxTE5pckFMWUtCQnYwdi1uWTlTbkRaTHRaT2hxdGExSWVBT1lhZU1DOW13MzF3R2ZNSG92bWM0UmRnOC1VSU9YMGVhX1czRWszYnh3OHNmZXAyTFE5R3FnOFZyWFhEdGttUVRhaXEzZHhhZ3ZYdmwzcExaaWczdWpZU0h2Rmoxemh6bWRaeEpKOWxfcHA4bzZ6WDBKMnkxRjZFamlyXzJXTXRieE5FbE1tNkk4Z2hkWm9hay1VRlVsLUY0SnUzZy1uUmI4R2pRUmJRV29rZzhwVWFtRzRISGVGX3lRcHFPR3o3cmlid0V1X0VrRmhxX2lreEZ0WHp0ZWFsS3NUM0h3Z0xrbGlrQVJJNXpUOG1vQQ?oc=5",
-        "source": "O GLOBO",
-        "date": "Tue, 22 Dec 2026 07:00:00 GMT"
+        "title": "Ucrânia anuncia primeiro ataque bem-sucedido de míssil de fabricação nacional contra alvo russo - RFI",
+        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVldSaTBMVnBhcGwtcFdYMUt4NFo4X0ROU1FqaGNfNy11VjkxVzE3cDFnRXRJQUVndzNqM2xYdkZnX055QjZTNF9LU3FSd2M0RmRIYWlBRVh6OGlYOWtYRThtT2FYaE9EaGdnUjhjR3Q2dUJxbjExNE5HTFRKQ0J3MHlaeDFCcFdQMnphNDh4QXpMRXFVelFJRHlueVdfVW9iVVZUQXBOenFrclk1S1FmMGM4NnNSdHFSdVl4eTRwZV84RlYwOW5DYUFPbXVhakxYTmt5aFhTNlBhV1EtRzQ0Ymt1ZFljMldl?oc=5",
+        "source": "RFI",
+        "date": "Tue, 22 Dec 2026 14:56:26 GMT"
       },
       {
         "title": "Zelensky acusa Trump de ficar \"do lado da Rússia\" - RTP",
@@ -117,6 +117,12 @@
         "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUlBfaXNiVHRILWRNOFZaS3p0eHBfelJ2OWhYZnhVQ0hsenpFWXdrQ1lkZUFLdUxENGdSNzRYV1lsZFJITnEyRWFSMV9vYlVnaEotd21jb1lpa09yWE51T25iRGZFMkI4THk4RVJabVZtZFAxdFVzRFJpemJjX2xYaFR1UHh2b0tfakVJRExwY0xuUE9nSFJYMXBtRnAyMFA0ZDNZZEZyeGhVRExBZlFqSWw3NEhKYjdFOTc4eVdkdw?oc=5",
         "source": "Euronews.com",
         "date": "Sun, 13 Dec 2026 08:00:00 GMT"
+      },
+      {
+        "title": "'Não passou pela minha cabeça ir embora': diz esposa de veterano de guerra ucraniano que perdeu as pernas e braço esquerdo - O GLOBO",
+        "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQdDNFRExZbzNlVnduaXlJMUxCbFJhaDI5b0pkd3ZRRFNOUkR0c2p2dkc2ZnhlQjRuWmVhVEZXNXFXdHdFUDNOM3VObjdSdTltSFdRWm5SLVltQ243SVEwa1liNS1uMEM3NV9VaXRfeG50LVoyWW9LYUZoclpLRWJSbjFzSFVVTTRKMmlZN0pHVE5neEtZdjdpRWdUcUlwSThldzZpQVd3NW05dXhOSjVsaXczZTA0YnVOcVFRVXdxYVhSMjRrNWxxNEpBMFRfMGFPYmJiVTZoZFUxRlZEY1k0QUlSdldjRkc1amZEOW9UUVVxcnFXUFhtbWswWllXT1JrLTlhWXNn0gGUAkFVX3lxTE5pckFMWUtCQnYwdi1uWTlTbkRaTHRaT2hxdGExSWVBT1lhZU1DOW13MzF3R2ZNSG92bWM0UmRnOC1VSU9YMGVhX1czRWszYnh3OHNmZXAyTFE5R3FnOFZyWFhEdGttUVRhaXEzZHhhZ3ZYdmwzcExaaWczdWpZU0h2Rmoxemh6bWRaeEpKOWxfcHA4bzZ6WDBKMnkxRjZFamlyXzJXTXRieE5FbE1tNkk4Z2hkWm9hay1VRlVsLUY0SnUzZy1uUmI4R2pRUmJRV29rZzhwVWFtRzRISGVGX3lRcHFPR3o3cmlid0V1X0VrRmhxX2lreEZ0WHp0ZWFsS3NUM0h3Z0xrbGlrQVJJNXpUOG1vQQ?oc=5",
+        "source": "O GLOBO",
+        "date": "Tue, 22 Dec 2026 07:00:00 GMT"
       },
       {
         "title": "Nuno Rogeiro: “A Rússia lançou sobre a Ucrânia 2500 mísseis, 64.000 drones e 84.000 bombas só este ano” - SIC",
@@ -143,22 +149,10 @@
         "date": "Sat, 19 Dec 2026 16:16:01 GMT"
       },
       {
-        "title": "Rússia e Ucrânia trocam 502 prisioneiros de cada lado em acordo mediado pelos EUA - Jornal do Comércio",
-        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPS24xZWE2MzI2aFQ1SkxNN1JpUVlBZVhuam9tQUVJS2RCNGtoZVFOdlFlMmZMQ1pvNTVvVHUzcFl3Z0VlX0dFalY2Mll6VVNkZVVhVXhmNDNNSGJzcEgtTVlaZlZNNlBuMFVMRXZtQ1RwQzJrZ0FueEh2Yl9wMGw3bjFtYkI2dEdaVEVxXzhRMFlKUGNsaldmWDdLMGFuZXBMWjNQRXAxMHRwLU12TGVRSzZiaThrWlhzWVctVEYzNWdyWTlrN0tEblhpeXI4RkJ2ck81MldReWViRDBlVDFveEFlTQ?oc=5",
-        "source": "Jornal do Comércio",
-        "date": "Wed, 16 Dec 2026 16:27:17 GMT"
-      },
-      {
         "title": "Polônia acusa Rússia de pagar jovens poloneses para vandalizar monumentos como parte da guerra contra a Ucrânia - O GLOBO",
         "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxObkRtMnJRTHF3NUJUUTk1WktXY0wzVllWYUZyQVB0QkhnRVlaWDZndGhiLVNqcXZ1YmFia19xTC1wbXBwclFZbFJabG9FYU5ndHBJdWt3QnZBSTJsR3ZzY1RxUXRsQncxRF9WU1NmTzBHdmlEN3NRek13YzRJeWJ5UG5qUW9iSnBCWmo1VDJLQk9GUUZyUTd3UkIwTnpuYTBKRWJvejZHTjRPZzVySXRqSlFXM1VHcnRmQW42UHI0bGc3d2pWV1JsOTBKQ3MwUEhHWk5lN1dOMllMQWlEMmNsRXBudHlSelhiQmFkS0U1WG9LaFRFZlpGRzZ0WdIBigJBVV95cUxNV2JtanhDR3ZueG5ydFZSVHh0dHB6MTVRWWlmQXh1am5QaGtic0VqYXZIeVBOYXdmTVBmcDAtVXNrSF9rQzlRbGxCaTdfMktsMldfc3NQQndrN1JCWmM2cW4tNVhNVzFubXhfWTFWeS03YVRQQmkzdzVaekJvdWV3UUxMYzZ5YVFrWmh1dmNLOUpSM2JaaXRDTElLRXZLWmwtS0ZaMDlmSUVITmVMclY4Y0FDLUw2aVdkSHdfckMxOXZ2VkZzTl9Yc0pwU1JjWTJYaTlMVTFhLVVvR0VlTXlnVVZOR0wxWWlJeUVVT1hmS0hXaWRTYlJHLWtxUXl2V0pjNlVQV1lxekFGdw?oc=5",
         "source": "O GLOBO",
         "date": "Sun, 20 Dec 2026 09:37:23 GMT"
-      },
-      {
-        "title": "Ataques russos fazem pelo menos sete mortos em Kiev e Dnipro - RTP",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRmlHN1FlVnh4WGwyWVZqUHR1WkJ4Tk9MNXpORktKWjRsa0JoQ2xuM2lfWkl2T0UzQURQRlhib1V4UUZubXdZemlWYjhNVl9kVmpJeHhQVHBLYldJZFpGQ1FMblFsa0xWajJYaW5wVzBCcTlhcVJFa2dKSUFGY2l5ZmdiTkxnZEgyMVhVR3ViQ1VfUEZmSll1dWlSS1NRQXZFZWdNZGF3?oc=5",
-        "source": "RTP",
-        "date": "Tue, 15 Dec 2026 22:42:47 GMT"
       },
       {
         "title": "Ucrânia: Declaração da alta representante, em nome da UE, sobre os ataques contínuos da Rússia contra civis e infraestruturas civis na Ucrânia - Council, European Union",
@@ -171,6 +165,12 @@
         "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWGhSd3UtV0U3cGZieUZYXzJiaU9vTGxSWVp5VFlQMkE4NmdWVTZfVm1DSy1WbC1BZ2hJSHl3REdHbkFrcndfUS15eUUzSkNST25OVG9tR2Flb042V2tVQ2dFbmxkSGRIN25JVXFxbUg2Rld1bjNkVzNLWDhBSER5T2I5NDlISWQzYWs1MHBJNU1wcWtSV0VLOF9RaVpubU81?oc=5",
         "source": "Diário de Notícias",
         "date": "Fri, 18 Dec 2026 09:03:01 GMT"
+      },
+      {
+        "title": "Ataques russos fazem pelo menos sete mortos em Kiev e Dnipro - RTP",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRmlHN1FlVnh4WGwyWVZqUHR1WkJ4Tk9MNXpORktKWjRsa0JoQ2xuM2lfWkl2T0UzQURQRlhib1V4UUZubXdZemlWYjhNVl9kVmpJeHhQVHBLYldJZFpGQ1FMblFsa0xWajJYaW5wVzBCcTlhcVJFa2dKSUFGY2l5ZmdiTkxnZEgyMVhVR3ViQ1VfUEZmSll1dWlSS1NRQXZFZWdNZGF3?oc=5",
+        "source": "RTP",
+        "date": "Tue, 15 Dec 2026 22:42:47 GMT"
       },
       {
         "title": "Ucrânia volta a atacar ponte da Crimeia com mais de 200 drones e mísseis - Expresso",
@@ -187,82 +187,64 @@
     ],
     "portugal": [
       {
-        "title": "Cabecilha do PCC finge ser diplomata para deixar Portugal - Correio da Manhã",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOVo4YUFrUnRmaGVVVFM0T0tJRUlfaXpzUFJ2c2d3bHNqbUFJWVJrMHBhUVdaSEtoazdXTXNUa2t1OVBWbHF1RTR5TjBzRzNla3dNY2lhb3lfeXFWOEJ4bTFDQUtMdmVvdWJqYUtJYUtmLUcyVk5Pc2dVYTh3Mm51REpLeFA4aWRMTXZIVjVnOEtEV3BVelpPVzdR0gGUAUFVX3lxTFBqRjRwbUtmQTZXT1JXNFJaeU9VUVd0WlFZbVdtX2hDYi1LZ1JFZEw3VVc0cnIwN2ZDQWgwNFViUHNNbENTZnY0c2h3eDdZRXJKVWhNRkgtUDZJR1ViYnNQdG5qZktra0RENVlUNF9Qak9RczRLaXBoLVpnYnZfY1QyNzJIVjVrNWc3R3JYeUx2ZWVZRFk?oc=5",
-        "source": "Correio da Manhã",
-        "date": "Mon, 21 Dec 2026 00:30:00 GMT"
-      },
-      {
         "title": "Papa Leão XIV vem a Portugal em 2027. Igreja portuguesa aponta para visita entre 10 e 14 de junho - Observador",
         "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNS1NwdnltOXEwclZhLXN0V2E3SklZb2hpMDhGbERqTnNHSC1ieVFKSWdGT3RVSlpvMXhxa2JCYXd2NklEaTFOa1l6Wkd6LW1UMWZyXzZYcnV6NGlpeXlnY2VkdDN1Mmc1Q3BIRmJBbjlKWGV5bHVEZHZmeWZEdTlJLXZaR1d1SFduaUNQeWNhWnpKWE8wc00tSTd4dF8xLUpMaTBLS3ZrWUFpUnFJQ0twNURLVzFqa09kdVpqdnpqei1QTzNLc1VIY0pxOA?oc=5",
         "source": "Observador",
-        "date": "Mon, 21 Dec 2026 23:53:00 GMT"
+        "date": "Mon, 21 Dec 2026 23:43:00 GMT"
       },
       {
-        "title": "Papa Leão XIV a caminho de Portugal no próximo ano: saiba quando e onde - A Bola",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZE8xYlJpR085UHhOeEcxV0hHUkhsX2tVeGtBWGxJbGozN2F4b3ZEMGNuMlhRMk9iT25aR3EyRU44LWpLWHJYYW10eVZ6dDk0S25MZW5NZGVLWndTcVVqbV9WYnc3VlBTWExGV0xLXzV4bXRMYUtwR1VKREJMMFJnQ3FIX2V4QmI0T2Z4emF4WnJMSzVicUNtNWNfNjJrU05La1pHTGVOUFY0UmJMbGJhRlU0bEhzcm0wQ3I1Vg?oc=5",
-        "source": "A Bola",
-        "date": "Tue, 22 Dec 2026 09:17:00 GMT"
-      },
-      {
-        "title": "Núncio Apostólico confirma visita do Papa a Portugal em 2027 - Expresso",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMDI4cnJkT01ERlFTREJvM2dodHNkNXlWQ3g3TzVQRDFWZUwtYlZJekRuR2NabzVXQTRzMUpWSDRleTBHdWwxUF9DQ1NxX0ZzaUJuQkJmVEFyY2JkcnRGZVU1eWVYMnJaZjM2enJVaXo5Z3gwVVd2UU5sT09fWXFlRVRiR1dUQXk2d0Z0b0dtMWRWMVdLWnk5XzRtYTRnZndEc0JnV1dsZkVtWF94clhn?oc=5",
-        "source": "Expresso",
-        "date": "Tue, 22 Dec 2026 09:22:27 GMT"
-      },
-      {
-        "title": "Portugal fecha top cinco em 2026 do The One Club for Creativity - ECO",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbWVBTmFseTM4MDE1aWN6T0pIQ2EtMU1yazI5aVZidXU2SzVKLXpfdHJrdkx4TW1DOG8xTWtFVVhtQkoxVmlDNnNORzctdnVvUEkxdF9YMEtUNThLcjZNcGtaNkM5X3lLdTFrby15ajdWcWN4QnZWU1FLTzBDQm1qdmRoQl83MU1PcHNHV21MNy1DQkhlZUswWGdabw?oc=5",
-        "source": "ECO",
-        "date": "Tue, 22 Dec 2026 07:45:10 GMT"
-      },
-      {
-        "title": "O que é que Portugal não quer saber de Rui Pinto? - Público",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUEw3YzQtbXRRZXZ5bDlVTERPMnRmVE1FVTU2cnVlVERyZDNGSDF5Tk4wZVZhaWdnRmpvd3RzNTFreWs1SE1YUTBHWFMtVXBnOGNrY1lmV1E2bjd1RzFXcURCTXZxUWdaN3BlMF9oZFhPRFpSRGdaeWthamZiUjZZbTNSTEdIME40SllpSzBldkU2ZTVkYkE?oc=5",
+        "title": "Papa Leão XIV deverá visitar Portugal em 2027, diz núncio apostólico | Igreja Católica - Público",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdWZuVnZyQUY4R0hWUFg0TWZwa2w0S0FicS1OeEhHc1lsYUFidGVLRnc4Z09FamxodWZhTU5TQjlBeVpoZFdXZU1CazY3VmdURWNaN0N3Z2RUakhaNnZILUN2R2V2ZUFLOThvS2dRcDlCLWJxOEpxazBSTmpKRzk1NFM1ZzgxMnlHX2JUS0IyTzU3bUVsay1sME42b0hVSWgzVHlmZUdzcnhGQ3JDOGZsVVpHT0d6UEFYdmNIVA?oc=5",
         "source": "Público",
-        "date": "Tue, 22 Dec 2026 00:25:00 GMT"
+        "date": "Tue, 22 Dec 2026 09:55:29 GMT"
       },
       {
-        "title": "Sorteio da Taça de Portugal: siga aqui em direto - A Bola",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTFdaWHEzX1E1UG9keGE0Q3FfOFh5R3RYZlBrZEtRY2FwRW5hUGZIXzFYeGx1LVZnR1N5elNOSzhiTThHYjVpdEZGVW9RYkdoOFI4RFQ1bDZNY0k5aWJ2RTBsckZPdldXMC1QX0c4dW5Scmd0cjQ0eE1DUWJ5bmh0ZU9WNA?oc=5",
-        "source": "A Bola",
-        "date": "Mon, 21 Dec 2026 14:30:00 GMT"
+        "title": "Papa Leão XIV deverá visitar Portugal em 2027 - Correio da Manhã",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVVhtdEUxbDFqX3JieEw3QVBPMVZFS3V1NFJCaVM0OFlJaW4wUTlzQ1dPbzJiUkxMUThEeGNvT1B5NlZrcWhUWHVmZ2JGcmVLdzh3NzFLc2NzWHBuVE50S0dGRmxFcDdQSnVxNmFOTFlMQm9mNjdBbTV6VlNuRHkxck9zMHFpd01rQVljX0tTWGhKQjA?oc=5",
+        "source": "Correio da Manhã",
+        "date": "Tue, 22 Dec 2026 15:09:00 GMT"
       },
       {
-        "title": "Meias-finais da Taça de Portugal em campo neutro: as datas e o local do possível clássico - Record",
-        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPN0JTNzA4aEpmTHlhdkNCNmRjWnZ0OExPR2xsNGdFckRsTHJmU2FzMEV1ODQ3XzRnTk5jZzZJWWRzUEFyNmUxYmMzMjU1LWcwcEFsbVl1LUJVMV80N2FZWGd3Um9LNW84elJVU3RGYlljWDV2TXoyVEdoaGtIcUxhbUVVZGhDYzlrdjZYWXZkTl9ZYmo1b1dnOXFzMG5yQjQwSVQ2QkVaclRxeGxTdEIyU2V3YmdGQi1JTUN6RnYyUXFxWWR2X18xWGlnTDM1LW91ZW9SbmljVDhrM1lDb2ZSaE1OdW1vSnMtaDVFcE81bzg4Z9IB7AFBVV95cUxNYTBXSFYxNExSdDljYmY1cEVydDBVWnpIM1R6QnNVVzMyN3Q3WE93WHVwOTNFVWNoTlZSLWFpZUZ2b0FQejNlUE1kclEyLTNqTkVzaHVDRnhEVkl6dlk5aHNsekNka2xJOGpEWUY1STRjME51Zk92YVQxb3pHYzZPcnV2Y0Q5dWxZa1RmNF8zOHRxZUYxVU9SV1ZlWmkzLVd3bTdQU2kzRExNUlJLLW1uUjduV2pJNnBVeEpSVXV5QkNJWk1WZFFkaUpYejRHWlBGUFNMY0R4cmhXbWxKNWZmVzI3UUFRcHpJY0hXZA?oc=5",
-        "source": "Record",
-        "date": "Mon, 21 Dec 2026 16:07:00 GMT"
-      },
-      {
-        "title": "Liga Portugal satisfeita com a descida de incidentes de violência no desporto - Diário de Notícias",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObVZHeWJ5Vi15d3RBMFEzOHBES3U5X3htZlJaVFJ4MzNLaWd6OVVRVFdyb19fUU5jeUQwM01FU1NlOThjZFk0Sm90S3JjRlFKeFZST2NTcnd3OUhZSkRQcnVQVnhJSHE0UkJ5VVhyUzdfYTFsQjVmdHJkYVAtRmJyT0ZPdXFkN1BkRlE1UFd0UVZ0OEU3WlpPZUlzcXpzMGQ4aUE?oc=5",
-        "source": "Diário de Notícias",
-        "date": "Mon, 21 Dec 2026 21:58:12 GMT"
-      },
-      {
-        "title": "Banco de Portugal revê em alta crescimento da economia neste e no próximo ano - ECO",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSVZ6aXJ0UmtDV3hZNjY0WXZFeVRyNVYyN0VtdDRQSWJ6VTEtVU1GWUNRTkF2YXUxSGg2NG9Wc0xQNzV2ZV9VTlAwenl2OGpkc1hEWWE0NVRLR1pOZUJrbWFGNTBvVWpSbjhQQU83eUV5WUt5SldUQWMyOW40Ui0wcm95OHZNcGd3eUdGcWlGMEVGWmc2YXFIQ21hMDZRTUVTbmFSUVJmR3pZQTNiMGc?oc=5",
-        "source": "ECO",
-        "date": "Mon, 21 Dec 2026 11:00:19 GMT"
-      },
-      {
-        "title": "Banco de Portugal mantém PIB a crescer abaixo de 2% em 2027 - Público",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb19aTFVaeGtFRUlfaFFEQVd1RE9jNVA0VEdRanVIazcxYnBkdm54SlVPREZ3bHpyUFoyTnFsb1pQRFhUbFp0SFFQNnk0ZVN2Z2xrcFd1TU1oSnNqb1dSVUxiWEJVMFhBaVIzOUVLUlJXX3ZRNUtxODZNMlVvWUVzV3NTOU02X1hla2wxRkJyUHNMUDFBVEItOU93bV9fbmp0SnRIZ2gweWFxUQ?oc=5",
+        "title": "Jörg Böhm: “Sem regras claras, as castas resistentes estrangeiras dominarão as novas plantações” em Portugal - Público",
+        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPeXc2U2s4Z0JEelB6cnNHSVhVcXZ1dkZOYmxpRFJZRGJiTlB4elVHOVNMUENyUlJWUW9JZTNlZDM2eFFrRHlRbFF5c2kyNHRZXy1QZUdvcDlLcWpRaUF1bnVyejJNNXZOVzE0amdCTmJWM3VjR0F2b25ZbUd4bFRMUjY4SmtVUUxvaFZ0eFlDRWM5MDBqcThod04wb3l1TjRfcHpQUEN5NHhuckN3SEJqS0Z5bFgzVXJaWDFoN2Y2TzVqaFFmMEJHTE1aQnZOLUVhSzIxVjNOb1BlZ19QdEFlY19hR3JjM2c?oc=5",
         "source": "Público",
-        "date": "Mon, 21 Dec 2026 12:57:03 GMT"
+        "date": "Tue, 22 Dec 2026 17:01:00 GMT"
       },
       {
-        "title": "Banco de Portugal espera défice de 0,1% do PIB em 2027 - RTP",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPc0gweXhpN2l6Z1pfX0RmdUU2b3pjTkJsUDNHNHVhRFBvYVR5ZU5yZVpPa0trQ3BzVVE5NTF1Z3p3Z0VQcDdrNzVXUG95c3ZMR1ZxZzhoU2NrcVJ3dDYybkxOSFFFajFHNDZLLWp4by1KcHE0ek9uSlJ1blZnZFFyam5OTkpmSlFpSnlMaGpMd0lCZHNUR2JSbUxENExzUzY0?oc=5",
+        "title": "Flávio Bolsonaro visado em operação da Polícia Federal com ligações a Portugal - Jornal de Negócios",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYUJkWW9WN1B0ME1wMW5pRENrdW00NEFRS3I1UHhlUkhkRzVyY1QzMVJxeXZ6Ti1BcVZQQl9KQlVEVGZBY1FUOXlVLUNfb0M3dmxnckJZME9HSU9BYmoxRExjYzRsWk1FbU1qZTNRTjVGelpEZGFRQ3hSbFNPUnRIQ3QzUnppT3dYQ0pYRDkwWm1LQU5ldUFlYmtzbkVuTFZKdWVDMXdPZVZmSFlTR09ob2RXbVZwcjhTT1pObnJFMzVTTzdTMngxNGx3SjhWaDZW0gHLAUFVX3lxTFBLVUZOMmlRbVpCS3dPbDkxd29pYWpSOU1xQk1qY0hYSzBoTGxVdWtURzU2MnpNbnJndEM0NV9FVXFUWVZySVVFT0VtNTh4YUp3ZXBBckZfV1hZYUtZUG8wSTUzQlVrZUd3MjY2cW1WdWNQRHVVU2hjenVuZ3NqaEFLMXJHaW5jOUhuOGVzZUp0XzVpOTFBX19BUUgyak8taG0xQ2hUeWlCdlBFVXRLSmc0cHA5VUdxdmw0Q1M2VTg1VTNBY2llc0pOWjVn?oc=5",
+        "source": "Jornal de Negócios",
+        "date": "Tue, 22 Dec 2026 15:13:10 GMT"
+      },
+      {
+        "title": "Mistral admite investir em infraestrutura de IA em Portugal - ECO",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYlNKVzV3SWloN3ZpZDhDV2dMMmMwbnhkS0ZiNTl2YkhPb1FvV0hheUVQV1JEMlQ4R2gtejZybmJkeHVOX1llYnZ5TXRvRXVYa2F2cFJldTcxOUIwX0xvazdQZHVWTXpwYjdpUXVlNWs5VzktSEVhbDFUMHRpczFZVTJBTTU5YTlGR1BRczRmWDUzTFI4MVE?oc=5",
+        "source": "ECO",
+        "date": "Tue, 22 Dec 2026 15:03:55 GMT"
+      },
+      {
+        "title": "AIMA anuncia plataforma digital para certificar contagem do tempo de residência em Portugal - RTP",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORDgwR3JrX2s1aENBaENtNkJTb2hLSkViVlA5OEVRUUQ3a2p2bHVTblVNVTdEYXdnS0VMd1UydF9iUmFneWR4UnIwZ2dUaEI0d1oxN0JCREFBa2lEOW9KV1VhQmpXTFh2eXllNGZTZUZWZTQybkhTRTBNU3IybFR6RGE4Z3gxNnd2S3F5UTdHVXpOTDhzTEpFNGlUdUVtM3YwTUNZeFh2X1poUnVRa0UwWUNzYWpCVUFOeG1PSExvMUM5RW1Ob2E3bkFaQndyZw?oc=5",
         "source": "RTP",
-        "date": "Mon, 21 Dec 2026 13:41:09 GMT"
+        "date": "Tue, 22 Dec 2026 11:16:14 GMT"
       },
       {
-        "title": "Portugal reforça ajuda à Ucrânia com têxteis e munições e situa valor de apoio em 2026 nos 220 milhões de euros - Diário de Notícias",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRnd2MWRNVWhTdXJUU3RXQUxLZzllaWxKWlVEaXBlQ2ptN04zalduems2STZZaDgzMGpJeG1GdE0wa09TWTJhNXlLdjBkU0hLeUhTUWlUd1ZTWDE2VGZLZmdOYVNHaGRtNEJ1a2p4dzgyWDBwMkdVcWhMSy1PamhMRHotVTFZa255dzJvRF8xMDVlX3lJaXpJYnF4T0dDUk5mUjNpOGtWb3k4VjhpdXdPS1pWM1gtcGk4YmpXdUxURzZxbzYzN3RjVUdERTk3Yk1M?oc=5",
-        "source": "Diário de Notícias",
-        "date": "Mon, 21 Dec 2026 11:34:19 GMT"
+        "title": "Precisa da certidão de contagem do tempo de residência em Portugal? Agora, é online - Público",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeG1IdTcyS1R0REFrNXJydmsteW15MzFRSzgtQ1VNRjdjWEV6ZEZrbkZ0WGs3YlFYSDhJUDVOZW8zeGtoZTAwN2lpRUJwd1l3aHZOUVBKd2NuLXlOd3hMaHpJNF9yYjRHdTZYTVJLWWJmVzZfRGVYcE9qaEVCLTJLLUhnd3ZTUnl2SWxpYktKV3BfVzBydk8ta0NPQlEtdGstQ2d2Njd1WGEyLVhMMDVIQ0Z4NnJtSUg4YjhwLUVLeEk?oc=5",
+        "source": "Público",
+        "date": "Tue, 22 Dec 2026 14:56:21 GMT"
+      },
+      {
+        "title": "AIMA anuncia plataforma digital para certificar contagem do tempo de residência em Portugal - SAPO",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaEJxalVaMVJzcm16dFlMdlhVa0Zkbk53R0gyUm9LNnVFaVA4OUhoWEZ6MW5BS2RndTZxaGxOQmR2NGZRUWltYzd5Wi1scHdtV042QS1aTjZsa3pzMEdKWHpQNnE2bjJvSEhqOFBPakE1VTQxRGw5VG9aMHcxemk0OUZGQnNpX19aWHdxcEZQcVBXRjdFakF6VjU0eUI2Q19EcXVtUTZVR1FRYW5zbzR1Vkd4SEg5eldVMDZCdC1JTmt1LWcyRUlOMXg5NmJMZ2ljMFR1dXNR?oc=5",
+        "source": "SAPO",
+        "date": "Tue, 22 Dec 2026 09:56:00 GMT"
+      },
+      {
+        "title": "Fardas de combate e munições: ajuda de Portugal à Ucrânia acima dos 220 milhões de euros em 2026 - Euronews.com",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOENPTUNpMklhSFB6bURoT3N3MXktTVgtbHF4UllkN2ZORVhqelBZSW1tRXNTTTRFOUFxNFlxLW5GZERGU2pGQnV6cGo1V29vZG02YnpZNUpBa1VnU0F3cGo4WTh0MGh6bUR4anpFV2ZJMVJjV2RHSnpNenN5SWNQTzBJNUQxd0lCU2U5aHhUMS1jdXYxRXlBbncta3RMSjN1NkhYWUJ2dW4taW9pQU5QVlVPbHV2WVBNN1J2MDVKV3pPNzQ?oc=5",
+        "source": "Euronews.com",
+        "date": "Mon, 21 Dec 2026 14:29:30 GMT"
       },
       {
         "title": "Portugal ultrapassa 220 milhões em apoio à Ucrânia e mobiliza têxtil e munições - ECO",
@@ -271,10 +253,28 @@
         "date": "Mon, 21 Dec 2026 15:21:04 GMT"
       },
       {
-        "title": "Portugal alarga apoio à Ucrânia através da indústria têxtil e de munições - XXV Governo Constitucional",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTFZ6aFRJRWo0bDFXdXZLX2NZaDBIeXg3Y2NLTDdoLS1ZbDBEcmdjZzBfODNuZWdVSDdicnA0TXJoUUpsMU85WXZoejJjMjgzWDBHblpTaXg3SGRQMEpSMWNVb3lWTmF5dGxTWGV6SVdsWklLdG5mNmt2cUZscDgzZmlFYWVfSy1kc19WSzh0WDJaUGhzM2dsQnU5LUNLaHVnRDVZNW5lOEhhUEhtZFRNT3Rud0VqM1hqYnpWNEMyaXlmLVVW?oc=5",
-        "source": "XXV Governo Constitucional",
-        "date": "Mon, 21 Dec 2026 12:46:00 GMT"
+        "title": "Portugal reforça ajuda à Ucrânia com têxteis e munições e situa valor de apoio em 2026 nos 220 milhões de euros - Diário de Notícias",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRnd2MWRNVWhTdXJUU3RXQUxLZzllaWxKWlVEaXBlQ2ptN04zalduems2STZZaDgzMGpJeG1GdE0wa09TWTJhNXlLdjBkU0hLeUhTUWlUd1ZTWDE2VGZLZmdOYVNHaGRtNEJ1a2p4dzgyWDBwMkdVcWhMSy1PamhMRHotVTFZa255dzJvRF8xMDVlX3lJaXpJYnF4T0dDUk5mUjNpOGtWb3k4VjhpdXdPS1pWM1gtcGk4YmpXdUxURzZxbzYzN3RjVUdERTk3Yk1M?oc=5",
+        "source": "Diário de Notícias",
+        "date": "Mon, 21 Dec 2026 11:34:19 GMT"
+      },
+      {
+        "title": "População residente em Portugal aumentou 0,32% em 2025 devido a componente migratória - Observador",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNkJ5cE9lcTJNWlJ4S29fRXJDOVczMVZxbkRFQ0dFMEplekVGR1EyTWFWR24xTzB2ZXdpdjE5Mm1HblVtT3lrTGZ2VFRONThRVTA4WHBvQ3lKN0xfb3FYblpKR2thSWdEa2RyMm1hQXlpMEdYd1ZCOExGVEFzZy1HVXI1b3BqeXdpRS1wUlV4TXJWREZHRnd4SXRWLW1oYmluVXlKckhiSlloUWdfYm12YWhGMjZrbGxs?oc=5",
+        "source": "Observador",
+        "date": "Tue, 22 Dec 2026 15:50:00 GMT"
+      },
+      {
+        "title": "Médico de Maradona condenado a 10 anos de cadeia - CNN Portugal",
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUzRVRW5jc0ZDdl9PLU1mZ3k1Qzd6QU96Wi02Q0psR3pvenlKRzVpZ0dHc2FxVTdGczZTTmJ0Z0tKSHp1ekdJWmpFTkZjQmJHTjNweEpoaFBaZVJ6QVhYNjVZeDJRQWZXeS1xYVpLd0p5bkFTdDYtX2R0T0FQcHRWMHJSdVc2RkFRVmhJZTJsa2JMalctV0ZLS1hveW5kWnBwUzNsQ0hMU1NMS2ZIOXV6WVVtTjZWWGQ4U3FOcGdYeVlzM2ZIV0c5RE5tU25iOGtGcEFYNjdZZkswNUU?oc=5",
+        "source": "CNN Portugal",
+        "date": "Tue, 22 Dec 2026 16:35:46 GMT"
+      },
+      {
+        "title": "Sorteio da Taça de Portugal: siga aqui em direto - A Bola",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTFdaWHEzX1E1UG9keGE0Q3FfOFh5R3RYZlBrZEtRY2FwRW5hUGZIXzFYeGx1LVZnR1N5elNOSzhiTThHYjVpdEZGVW9RYkdoOFI4RFQ1bDZNY0k5aWJ2RTBsckZPdldXMC1QX0c4dW5Scmd0cjQ0eE1DUWJ5bmh0ZU9WNA?oc=5",
+        "source": "A Bola",
+        "date": "Mon, 21 Dec 2026 14:30:00 GMT"
       }
     ],
     "economy": [
