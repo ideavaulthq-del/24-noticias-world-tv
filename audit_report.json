@@ -1,6 +1,78 @@
 {
-  "generated_at": "2026-12-23T16:28:48.145026+00:00",
+  "generated_at": "2026-12-23T21:29:31.725997+00:00",
   "audits": [
+    {
+      "article_id": "5e0ceb1249482ff8bdf9",
+      "sources_detected": 1,
+      "issues": [
+        "sem_segunda_fonte_independente"
+      ],
+      "status": "revisao_humana_obrigatoria"
+    },
+    {
+      "article_id": "da4c99be6c1ec9468ad1",
+      "sources_detected": 1,
+      "issues": [
+        "sem_segunda_fonte_independente"
+      ],
+      "status": "revisao_humana_obrigatoria"
+    },
+    {
+      "article_id": "d60aaa6e39b0dd4653e9",
+      "sources_detected": 1,
+      "issues": [
+        "sem_segunda_fonte_independente"
+      ],
+      "status": "revisao_humana_obrigatoria"
+    },
+    {
+      "article_id": "45264bf228e8defb1d13",
+      "sources_detected": 1,
+      "issues": [
+        "sem_segunda_fonte_independente"
+      ],
+      "status": "revisao_humana_obrigatoria"
+    },
+    {
+      "article_id": "395b5526e3b77d047fff",
+      "sources_detected": 1,
+      "issues": [
+        "sem_segunda_fonte_independente"
+      ],
+      "status": "revisao_humana_obrigatoria"
+    },
+    {
+      "article_id": "2fd5c9aa7cc15a7ba4e4",
+      "sources_detected": 1,
+      "issues": [
+        "sem_segunda_fonte_independente"
+      ],
+      "status": "revisao_humana_obrigatoria"
+    },
+    {
+      "article_id": "bf449766d92df7cc2ac8",
+      "sources_detected": 1,
+      "issues": [
+        "sem_segunda_fonte_independente"
+      ],
+      "status": "revisao_humana_obrigatoria"
+    },
+    {
+      "article_id": "a86e6b73c0c23816b8a2",
+      "sources_detected": 1,
+      "issues": [
+        "sem_segunda_fonte_independente"
+      ],
+      "status": "revisao_humana_obrigatoria"
+    },
+    {
+      "article_id": "24b24182eaa2d3c070bd",
+      "sources_detected": 1,
+      "issues": [
+        "sem_segunda_fonte_independente"
+      ],
+      "status": "revisao_humana_obrigatoria"
+    },
     {
       "article_id": "73c1f2cc301c9c53204d",
       "sources_detected": 1,
@@ -10,7 +82,7 @@
       "status": "revisao_humana_obrigatoria"
     },
     {
-      "article_id": "8519e7ed123c61669258",
+      "article_id": "6db4f3a81be2bcd9a5bd",
       "sources_detected": 1,
       "issues": [
         "sem_segunda_fonte_independente"
@@ -18,7 +90,7 @@
       "status": "revisao_humana_obrigatoria"
     },
     {
-      "article_id": "45562006d4fb8972c59f",
+      "article_id": "df54d5337766dbcf00fd",
       "sources_detected": 1,
       "issues": [
         "sem_segunda_fonte_independente"
@@ -26,7 +98,7 @@
       "status": "revisao_humana_obrigatoria"
     },
     {
-      "article_id": "08c59c15ecd59b20cf18",
+      "article_id": "d2249d790cf6c4e279df",
       "sources_detected": 1,
       "issues": [
         "sem_segunda_fonte_independente"
@@ -34,7 +106,7 @@
       "status": "revisao_humana_obrigatoria"
     },
     {
-      "article_id": "c95ca881c1383c1e1214",
+      "article_id": "8536fc279a500cb10480",
       "sources_detected": 1,
       "issues": [
         "sem_segunda_fonte_independente"
@@ -42,7 +114,7 @@
       "status": "revisao_humana_obrigatoria"
     },
     {
-      "article_id": "f7bce2c3bb478aea130a",
+      "article_id": "6948f6641fddcea46c79",
       "sources_detected": 1,
       "issues": [
         "sem_segunda_fonte_independente"
@@ -50,7 +122,7 @@
       "status": "revisao_humana_obrigatoria"
     },
     {
-      "article_id": "ec761dedf779d295f037",
+      "article_id": "9e222f2ed29e0392b178",
       "sources_detected": 1,
       "issues": [
         "sem_segunda_fonte_independente"
@@ -58,7 +130,7 @@
       "status": "revisao_humana_obrigatoria"
     },
     {
-      "article_id": "07a660556e0da96e0148",
+      "article_id": "25f0d37f6fbc8637199e",
       "sources_detected": 1,
       "issues": [
         "sem_segunda_fonte_independente"
@@ -66,7 +138,7 @@
       "status": "revisao_humana_obrigatoria"
     },
     {
-      "article_id": "4819d4c8978172fa7254",
+      "article_id": "54981141cb10fc9754a2",
       "sources_detected": 1,
       "issues": [
         "sem_segunda_fonte_independente"
@@ -74,7 +146,7 @@
       "status": "revisao_humana_obrigatoria"
     },
     {
-      "article_id": "79f1f357f5e26e77186b",
+      "article_id": "7ca87d11c1a7855ca63c",
       "sources_detected": 1,
       "issues": [
         "sem_segunda_fonte_independente"
@@ -82,87 +154,7 @@
       "status": "revisao_humana_obrigatoria"
     },
     {
-      "article_id": "ab7007efaaf403e38f42",
-      "sources_detected": 1,
-      "issues": [
-        "sem_segunda_fonte_independente"
-      ],
-      "status": "revisao_humana_obrigatoria"
-    },
-    {
-      "article_id": "2fc535c5a723608386eb",
-      "sources_detected": 1,
-      "issues": [
-        "sem_segunda_fonte_independente"
-      ],
-      "status": "revisao_humana_obrigatoria"
-    },
-    {
-      "article_id": "b0332b2f259e920b228b",
-      "sources_detected": 1,
-      "issues": [
-        "sem_segunda_fonte_independente"
-      ],
-      "status": "revisao_humana_obrigatoria"
-    },
-    {
-      "article_id": "3c2b5ce380d76446b787",
-      "sources_detected": 1,
-      "issues": [
-        "sem_segunda_fonte_independente"
-      ],
-      "status": "revisao_humana_obrigatoria"
-    },
-    {
-      "article_id": "f48e3669b3dfab0f43bb",
-      "sources_detected": 1,
-      "issues": [
-        "sem_segunda_fonte_independente"
-      ],
-      "status": "revisao_humana_obrigatoria"
-    },
-    {
-      "article_id": "7486f6bad3ca32aca6ac",
-      "sources_detected": 1,
-      "issues": [
-        "sem_segunda_fonte_independente"
-      ],
-      "status": "revisao_humana_obrigatoria"
-    },
-    {
-      "article_id": "ca04e9fe0241e496a32d",
-      "sources_detected": 1,
-      "issues": [
-        "sem_segunda_fonte_independente"
-      ],
-      "status": "revisao_humana_obrigatoria"
-    },
-    {
-      "article_id": "34ff5bdaeb17f7e711f7",
-      "sources_detected": 1,
-      "issues": [
-        "sem_segunda_fonte_independente"
-      ],
-      "status": "revisao_humana_obrigatoria"
-    },
-    {
-      "article_id": "621ff709a7b036cb02a6",
-      "sources_detected": 1,
-      "issues": [
-        "sem_segunda_fonte_independente"
-      ],
-      "status": "revisao_humana_obrigatoria"
-    },
-    {
-      "article_id": "201513784f14038fd502",
-      "sources_detected": 1,
-      "issues": [
-        "sem_segunda_fonte_independente"
-      ],
-      "status": "revisao_humana_obrigatoria"
-    },
-    {
-      "article_id": "dbfedf190f8715c389ff",
+      "article_id": "0bbaa34b42c98afe3b6c",
       "sources_detected": 1,
       "issues": [
         "sem_segunda_fonte_independente"
@@ -178,7 +170,7 @@
       "status": "revisao_humana_obrigatoria"
     },
     {
-      "article_id": "af171891e0c33d1ed307",
+      "article_id": "510335bd804bcb2f104d",
       "sources_detected": 1,
       "issues": [
         "sem_segunda_fonte_independente"
@@ -186,7 +178,7 @@
       "status": "revisao_humana_obrigatoria"
     },
     {
-      "article_id": "640a5f3e14b2dbc307aa",
+      "article_id": "69cbf0c49da785fcd632",
       "sources_detected": 1,
       "issues": [
         "sem_segunda_fonte_independente"
@@ -194,7 +186,31 @@
       "status": "revisao_humana_obrigatoria"
     },
     {
-      "article_id": "b5b03a733ded8643dd4c",
+      "article_id": "681922c69160f133e363",
+      "sources_detected": 1,
+      "issues": [
+        "sem_segunda_fonte_independente"
+      ],
+      "status": "revisao_humana_obrigatoria"
+    },
+    {
+      "article_id": "e66ad487272ef1b02d67",
+      "sources_detected": 1,
+      "issues": [
+        "sem_segunda_fonte_independente"
+      ],
+      "status": "revisao_humana_obrigatoria"
+    },
+    {
+      "article_id": "0efa0addc1ab74ec2cbb",
+      "sources_detected": 1,
+      "issues": [
+        "sem_segunda_fonte_independente"
+      ],
+      "status": "revisao_humana_obrigatoria"
+    },
+    {
+      "article_id": "30e7bcf862f2daec8ae8",
       "sources_detected": 1,
       "issues": [
         "sem_segunda_fonte_independente"
@@ -210,7 +226,7 @@
       "status": "revisao_humana_obrigatoria"
     },
     {
-      "article_id": "eadbdf7f5b199badafb3",
+      "article_id": "02e7435d77da80fdec36",
       "sources_detected": 1,
       "issues": [
         "sem_segunda_fonte_independente"
@@ -218,7 +234,7 @@
       "status": "revisao_humana_obrigatoria"
     },
     {
-      "article_id": "8428ea2c849104c2a550",
+      "article_id": "08c59c15ecd59b20cf18",
       "sources_detected": 1,
       "issues": [
         "sem_segunda_fonte_independente"
@@ -226,7 +242,7 @@
       "status": "revisao_humana_obrigatoria"
     },
     {
-      "article_id": "65fcf3b72b039d81b96a",
+      "article_id": "4819d4c8978172fa7254",
       "sources_detected": 1,
       "issues": [
         "sem_segunda_fonte_independente"
@@ -234,7 +250,15 @@
       "status": "revisao_humana_obrigatoria"
     },
     {
-      "article_id": "ee5983828614a38a68b3",
+      "article_id": "ab7007efaaf403e38f42",
+      "sources_detected": 1,
+      "issues": [
+        "sem_segunda_fonte_independente"
+      ],
+      "status": "revisao_humana_obrigatoria"
+    },
+    {
+      "article_id": "d69f0a34b1b11ac5dbc2",
       "sources_detected": 1,
       "issues": [
         "sem_segunda_fonte_independente"
@@ -243,14 +267,6 @@
     },
     {
       "article_id": "9a478a575eb97d4fc1f7",
-      "sources_detected": 1,
-      "issues": [
-        "sem_segunda_fonte_independente"
-      ],
-      "status": "revisao_humana_obrigatoria"
-    },
-    {
-      "article_id": "4e4cb4cb2fb8a1c6dd22",
       "sources_detected": 1,
       "issues": [
         "sem_segunda_fonte_independente"
@@ -339,22 +355,6 @@
     },
     {
       "article_id": "4a37b890384a5fadc171",
-      "sources_detected": 1,
-      "issues": [
-        "sem_segunda_fonte_independente"
-      ],
-      "status": "revisao_humana_obrigatoria"
-    },
-    {
-      "article_id": "cf874ce20699bef8d8b5",
-      "sources_detected": 1,
-      "issues": [
-        "sem_segunda_fonte_independente"
-      ],
-      "status": "revisao_humana_obrigatoria"
-    },
-    {
-      "article_id": "c7ec36e7ec8e47441834",
       "sources_detected": 1,
       "issues": [
         "sem_segunda_fonte_independente"
