@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T16:47:30.088689+00:00",
+  "updated_at": "2026-12-27T21:07:06.831638+00:00",
   "categories": {
     "world": [
       {
@@ -7,6 +7,12 @@
         "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaFE1dEVqTGJNOUtqQmptQ0dGaTdDQ0otaWNvTXhrVzZVU2VtbEZNLW5QcjVuazlUUHRhZktvVS1yMFREUmZGMlJVMkd4a0dWQXZ0TFpYM1Y3WTZ4SDRHdWF3a2c0YUthcUtnUFRRZ2tCYU5ydmFlMzBiQ2hDbmRmMmdvSEd4UGpNdTA4ZDdlUThtUGRoam95LXItMUhsNzluZEZCZXJTeDNmZXBUc3dhNTVESGtXOVRTMmpj?oc=5",
         "source": "Time Out Lisboa",
         "date": "Sun, 27 Dec 2026 11:01:16 GMT"
+      },
+      {
+        "title": "O World Rapid Championship paga aos 35 primeiros. Para cobrir seu voo e hotel, termine entre os 25 primeiros. - World Chess",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkWndKU05Ib2NpaFlQa2x3YjB6RFBDYU5XU1BNRmdVdXlQMlFKR2VaLUI4d0pLMVQ5NHdSRndKcFFBdXZpZm5fOU16OXZWaU5mZlNQVXRSMVRBU1Q4dVdBUFEzRlJ5TWN3UkVhOA?oc=5",
+        "source": "World Chess",
+        "date": "Sun, 27 Dec 2026 17:27:04 GMT"
       },
       {
         "title": "Como a IA gere uma cidade flutuante: conheça o novo navio de cruzeiros da gigante MSC - Expresso",
@@ -25,12 +31,6 @@
         "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLURDd2t4b0x2dzNISklxX3dibGFNSG83NHVhdkhrcF9qVWhqaDdLMVg5Ty1JQ0JnbHA4ZmxfTGJoUjFKcU1WTm1rbm1mNlY1al9sOVlERE96ZmcwWVFZTGo3bXVYdDVFV21nU2NaSWd0dE4yX3FDeWp4emlIWFVCaUZ0VkZoS055NGJxS3lVZks3QnExeVJiaXMxOXM?oc=5",
         "source": "Volleyball World",
         "date": "Sat, 26 Dec 2026 15:10:24 GMT"
-      },
-      {
-        "title": "Calçado: World Footwear destaca Tropimática, parceiro do FAIST - Notícias de Aveiro",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPODRNdWc0N3M2VEFhdjktOVNBSUZBUzdWNTNRazhnTF82Mzc5WlJ0X1h3ZmZ6a05Dd3VoZVFSdHEzVm5DenpVQnN5MlA0YzhlZ29KNU5ocUZYX29BQTJQUy1QVlFKdGo2OThKYkRVVVc1QS1RaHktY0xzbzA4dzVzMVF4akh0d1hpMUVzcXdxOTdLVzVfdkY4ZA?oc=5",
-        "source": "Notícias de Aveiro",
-        "date": "Sun, 27 Dec 2026 00:06:42 GMT"
       },
       {
         "title": "Wall World Strategy ganha modo Tower Defense grátis - Future Behind",
@@ -57,16 +57,28 @@
         "date": "Wed, 23 Dec 2026 22:13:10 GMT"
       },
       {
+        "title": "Calçado: World Footwear destaca Tropimática, parceiro do FAIST - Notícias de Aveiro",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPODRNdWc0N3M2VEFhdjktOVNBSUZBUzdWNTNRazhnTF82Mzc5WlJ0X1h3ZmZ6a05Dd3VoZVFSdHEzVm5DenpVQnN5MlA0YzhlZ29KNU5ocUZYX29BQTJQUy1QVlFKdGo2OThKYkRVVVc1QS1RaHktY0xzbzA4dzVzMVF4akh0d1hpMUVzcXdxOTdLVzVfdkY4ZA?oc=5",
+        "source": "Notícias de Aveiro",
+        "date": "Sun, 27 Dec 2026 00:06:42 GMT"
+      },
+      {
         "title": "Cabanas Black Bridge / Wiki World - ArchDaily",
         "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DelhQWVVDTUl0MGRlWEZXSkMwNVRwY3Axa2luYzVnME1oNW9kUmtZMG5FdFh5aHZ3QUR6TmZJM2ZYcUNsb3dyc1l2Qkd3ZW40UkVjWE84ODdTMmRDUThZU3JLSGJyeWJodU14SmVxMTNVQ18tYU1r?oc=5",
         "source": "ArchDaily",
         "date": "Fri, 25 Dec 2026 05:00:00 GMT"
       },
       {
-        "title": "Um guia para o World Rapid and Blitz em Istambul, onde alguém sempre perde a paciência - World Chess",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5PWG5rOEMtT0cySUFzZnduUGRVNjJhWHdEdGdKN19LV3BYOWtKYWQ2MFhaQjBuUTlXRGVHZno1VzJteDhmNl9YdEM3enRxVE5odEtyR2p0aG53TXd5RTRQLVJqb3gyUy00TEF2RlAya1ZKcGljQ0d3?oc=5",
-        "source": "World Chess",
-        "date": "Thu, 24 Dec 2026 07:51:29 GMT"
+        "title": "Atualização para a versão 1.9.0 de Mario Kart World – já disponível! - Nintendo",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQTZ3SVhUVVlWYUNXNjNIODcybUJsYktvMWg1Tzc2dkd1UW9janMtS3V3M2RiaUNiSkVkVU9lbVczZWZWekUxZUFjcW5jMXA0R29uVGtvZFh4MExTQ1RvSXA0bk8yeUVwRkR2aWJ5czhxd09pV280NWpQUGJWVllBN1VIMExBRUhrSG1QOGhHRVFKQUo5dDYxcXQxQ1poZUlkd0pHbVo0a2pocDIxWEJXNHhBbFpucUw2RGVCVl9CWDV3eTJNY1FnMUk3SzhCUQ?oc=5",
+        "source": "Nintendo",
+        "date": "Wed, 25 Nov 2026 08:00:00 GMT"
+      },
+      {
+        "title": "Shadowborne divulga “End Of The World”, quarto single de Heaven’s Falling - MND Metal Never Die",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLUxRa1lJWHRBaGtsdmkzV0FXelhpdHZmcTZjZXpLclp4eWlWbk0zdUJZTHlyZWdWTWU5ay16bjdpd3Uxb0JaWnNJbHZES1BoSnFhRjc4ejJvVVJ5U080V1JjdTZTclN2VGxtcVB0QllLTF94U29IaXVDNEZZSDVubkQ4UTF4dkJleVNPN0hOUUdybFlQRFhqNDRSWnB4bW8?oc=5",
+        "source": "MND Metal Never Die",
+        "date": "Sun, 27 Dec 2026 18:03:26 GMT"
       },
       {
         "title": "The Legend of Heroes: Kai no Kiseki II -Welcome to NO WORLD- vai ser o maior e mais ambicioso projeto da série - OtakuPT",
@@ -75,22 +87,10 @@
         "date": "Sat, 26 Dec 2026 11:23:47 GMT"
       },
       {
-        "title": "Jumanji: Open World takes Sherlock Holmes’ Christmas Day record, but Doomsday keeps No. 1 - IMDb",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ETFVqS19sZVRvNGN3eEpMeGllc203QWFqbk1hR1o1RXpKUEVWRm9MaGJ0bkVNN2ZTWmM0OFlpV0lUamNUaW9FWkYyRF9PTFh6MkRFdXEwM21LZWkxZDVSMW4xZjVwcVduRTdN?oc=5",
-        "source": "IMDb",
-        "date": "Sun, 27 Dec 2026 00:12:22 GMT"
-      },
-      {
-        "title": "Gran Turismo World Series 2026 | Final Mundial | Trailer - gran-turismo.com",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeWxHelk5bTk2dFdIUGxmUG1QMmNXTURZT1lHbFRfOVpuWFhFZU1uS1lsLWh4Z3RfWURpeWtwbkZ5NlYtZjl1TFBab0E3djVJME1UZGZ4THpRdW9rcnd6bFM1RFpKbUtaLUpzNDZxaFJReWZ4dFk3YlFVZHhZOEpXOGxB?oc=5",
-        "source": "gran-turismo.com",
-        "date": "Tue, 15 Dec 2026 08:46:50 GMT"
-      },
-      {
-        "title": "World Bike Tour completa doze edições - Municipio de Lisboa",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdUdGcG5LRlBBN3NwNVk3a3FPdmpNbVNBbG9fZVAxUkhyNUNVNEtSUnU4ZkV1N3VlYm54LXZSUkxRTkJnNkNPZTBYbU1oSk93SV9vMUpsaW1FMlZ4LVppaEV1LUEtVHllMFAyeWFzVE93MDR2bUpxT3VwSnFJQlJtOGpnZkIzLXBLZGlHc3NUMVhWUnRfcFE?oc=5",
-        "source": "Municipio de Lisboa",
-        "date": "Thu, 17 Dec 2026 12:06:51 GMT"
+        "title": "World Press Cartoon Oeiras 2026 - Município de Oeiras",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1Ul9reVBFRXlVUXNVcjNzYkJCdDRpMktfTjN4Mm83RWdSU2U1dkxGRmphTWZGTFYzbkRELThvMlF5LUJpeG9jbVpuWGxEU0szWTNmR1NDV1FpMkJRWDhTZUZXVll4UQ?oc=5",
+        "source": "Município de Oeiras",
+        "date": "Sun, 27 Sep 2026 10:08:07 GMT"
       }
     ],
     "ukraine": [
@@ -119,16 +119,22 @@
         "date": "Thu, 24 Dec 2026 11:14:16 GMT"
       },
       {
+        "title": "Zelensky acusa Rússia de violar cessar-fogo de Natal - Jornal Económico",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMHR0WEZVV2I5ek0zUVBuVE04cy1XbHl1SVZxTGJoYXRuSGhXS3VjTy1WYUZSWnh6MDNKUHd3dF9FcUFTSS1nRXJrZnJrRFFXaUZrYnlxWXZLZEVsRXRrN0s1d052NHEyOXhGM3hWWHpwQ1N2LXlHNEwwdkJLZDY0Qjh6MnRQOWxyOHNrLU1aQkYwU0ZaamxaVVJn?oc=5",
+        "source": "Jornal Económico",
+        "date": "Thu, 24 Dec 2026 16:59:10 GMT"
+      },
+      {
         "title": "Ataques russos matam 10 na Ucrânia; países vizinhos relatam queda de drones - G1",
         "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWXkzWGNXemluM1BSNmFEVjZPdmI5YU9ESFBQcVlWa2FIQVJCS21kRTRXcExGbjBsenZFcHB3T3dDNm9uWnpfWmQ5aUhtMXJXdWpnX3YyWTdpMG1NZ0xWUmh4cXZVVVROcmg4SHRkN29zMDQ0cEtVRWZ6cmJoRmRrLW1XeXFNTUt5VGVIMHhXUlNOZC0wVkNzbmxvRDg2OWl3RnJ5YzZ1VU40WERjNE02YzZULXlfNFpGNmZPejFON0tVR2lB0gHTAUFVX3lxTE9ubVRsWnczb0pXS3paV1hiZTlZUmF4NzVHdGM3ZEJYVW9uTkxtMU9FbVpoZ0V1LXFRWXYwYjBlQUYzVTBtNWVENXU0Y0xvTDY2RzNuVjlMUXNiWjViVkVDODVpQmNBTGdCeVkwU1FFZ3NaZ0VqenJXblV0QVdZTzB0dTVCcWtzVmVVdmxhdmVGVWZqRE56eW1yMGdXV3pqck5xUURJR0E5d3JHZ2w0cXZyU25qZm9lWFF4b05xNm55d0g4Yk1iTF9qd0ZBbTRtaFlPTnc?oc=5",
         "source": "G1",
         "date": "Sun, 27 Dec 2026 13:47:57 GMT"
       },
       {
-        "title": "Zelensky acusa Rússia de violar cessar-fogo de Natal - Jornal Económico",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMHR0WEZVV2I5ek0zUVBuVE04cy1XbHl1SVZxTGJoYXRuSGhXS3VjTy1WYUZSWnh6MDNKUHd3dF9FcUFTSS1nRXJrZnJrRFFXaUZrYnlxWXZLZEVsRXRrN0s1d052NHEyOXhGM3hWWHpwQ1N2LXlHNEwwdkJLZDY0Qjh6MnRQOWxyOHNrLU1aQkYwU0ZaamxaVVJn?oc=5",
-        "source": "Jornal Económico",
-        "date": "Thu, 24 Dec 2026 16:59:10 GMT"
+        "title": "Algo correu mal aqui: árvore de Natal na Rússia tem as cores da bandeira da Ucrânia - ZAP Notícias",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE11Tm0yb2M5YmlxM3F3VjBOU3ZTcGt2RzN6OUtCX0c2eXE2aGJVUVNrSFBlTjNxUnJ3MXN4MF9Ua2x5RzJTWGZDUlFRalRoRnJxcENtdDVGb2NJRjU2dVZHTDNZNjZ5dTBUWEJLS0FPZ3pfQQ?oc=5",
+        "source": "ZAP Notícias",
+        "date": "Sun, 27 Dec 2026 16:48:13 GMT"
       },
       {
         "title": "Reportagem em Moscovo. Há receio de guerra com Europa devido à Ucrânia - RTP",
@@ -137,22 +143,16 @@
         "date": "Fri, 25 Dec 2026 14:49:50 GMT"
       },
       {
-        "title": "Após ataques russos que fizeram 20 mortos, entra em vigor trégua de Natal na Ucrânia - Público",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZVBUb1pBTjNrdktlNS1RQTVQNWFOcWYwVkF2NTQ3bUxMYkt4ZGVIRXFiZXFqdHNXcmUzRDZQaGh5anJHMEhsN2Q1c1dxUS1mcmRvaUxrWWRBNFdNbXRpVWxtc1NsWlJUajlnaHF5RHFQMTlnV3hDUWpNZWcwSXpQaXFwZDVzYnZuNlVUNzJrYjFaeGs0NWtrNXNzUFFZUC1nckFra2NTUzUtamk0dVZOOWdaMlQ1d1I4bkhYRlBQRm8tNHhR?oc=5",
-        "source": "Público",
-        "date": "Wed, 23 Dec 2026 23:52:39 GMT"
+        "title": "Putin reafirma que quer a paz na Ucrânia: \"Quanto antes, melhor\" - CNN Portugal",
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaHVsWkoyTlRNalYxWS1rMW9NS1Y5SlRDcU4wbld1RVVXQ3Btb3l3TGY0YkNsX2wzYi1zMDUxQ1dIR3Bnd0tCdFpkVnNZUG9kWHVLTlVsU3NNMmRodjNVeGpxa1czaTlYU1lqYUU4bWpVZ1RYWkx6UUhoa2dEMldmR0ZqRTdUMFBCMWo4NUZLWEp2MkpXUVdBYXdjakRVMzVZTzlYWXE5cGtzbWVwS21nRkFQZEJqMXlfWnM2MlRMT3U4eWRGRGkzM3NQNGdLM3VzT3B3a1lSajludms?oc=5",
+        "source": "CNN Portugal",
+        "date": "Fri, 25 Dec 2026 19:26:00 GMT"
       },
       {
         "title": "Ataques russos deixam mortos e dezenas de feridos na Ucrânia às vésperas da trégua de Natal - Vatican News",
         "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUTNmSExHT3JfZVQ0RmQwWE50U3RLckZNUks2YndJeXg0cEMwU19FZ2s4d095XzVEZFJHZ05OT2t5Y3RSQVhOM0RJS0RmUkM3TS1vVzl1aGhDMVBvUF9VRW5qY09ndVpudVBLY0xVWkIzUWpfTFIzNHpITV94MTNEdHA1U0s1NmZUcFFXbzRmM3FIcVRlZ2JJVTFZQm9jNk1mam0tdzJ0UWY1NWV4TGc?oc=5",
         "source": "Vatican News",
         "date": "Wed, 23 Dec 2026 12:32:54 GMT"
-      },
-      {
-        "title": "Putin reafirma que quer a paz na Ucrânia: \"Quanto antes, melhor\" - CNN Portugal",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaHVsWkoyTlRNalYxWS1rMW9NS1Y5SlRDcU4wbld1RVVXQ3Btb3l3TGY0YkNsX2wzYi1zMDUxQ1dIR3Bnd0tCdFpkVnNZUG9kWHVLTlVsU3NNMmRodjNVeGpxa1czaTlYU1lqYUU4bWpVZ1RYWkx6UUhoa2dEMldmR0ZqRTdUMFBCMWo4NUZLWEp2MkpXUVdBYXdjakRVMzVZTzlYWXE5cGtzbWVwS21nRkFQZEJqMXlfWnM2MlRMT3U4eWRGRGkzM3NQNGdLM3VzT3B3a1lSajludms?oc=5",
-        "source": "CNN Portugal",
-        "date": "Fri, 25 Dec 2026 08:00:00 GMT"
       },
       {
         "title": "Zelensky acusa Rússia de violar cessar-fogo de Natal. Moscovo denuncia \"346 violações\" do lado ucraniano - Observador",
@@ -179,10 +179,10 @@
         "date": "Fri, 25 Dec 2026 11:56:56 GMT"
       },
       {
-        "title": "Volodymyr Zelensky denuncia ataques russos de \"crueldade insensata\" na véspera de Natal - Observador",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc1dJR3htbFBEa3N6V0FKcE04OXZhR1l2cTIzN2E2VHJtV0JFZzJOQWxSdDFOQ3RyYnZ6eDdmdFROcnRSOHktRzZXMzBHTXNyQVdOX21ob2lXOVNPTngzM0ZwSFc3akQ3WEFoSFdIcGFZWUxpUlZtR2s0cTdsOS1QTzRlUldjdnExc25SLTNFZXl4MndXcXZ6TExrVjZHVHpEeDdLQ1laTmlFOGw4WnRseDBwcmR4THZpOGRJ?oc=5",
-        "source": "Observador",
-        "date": "Wed, 23 Dec 2026 11:11:00 GMT"
+        "title": "Ucrânia: Rússia anuncia tomada de três cidades em Donetsk e Zaporijia - Executive Digest",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNHBqbzlMNldGYkd1UXltV1l0Y3dJRDNhMk9zOXVZbXdKSVlzYTVxVzZtTlhoSGo2eTdoSlBTajV1a3dPYk9rd25McEtGLXVHVFhFdG1hTm5xdndpS1Rkal8tY1dCaElSYlF4QjBEa3ltb0FJY2NsM29JTWRzUC0wYnZyX3pkUVhuTHh5X2ZleGQxcTdETGNWdTRRZ2lCUFp5QzlZ?oc=5",
+        "source": "Executive Digest",
+        "date": "Sun, 27 Dec 2026 09:31:00 GMT"
       }
     ],
     "portugal": [
@@ -193,10 +193,10 @@
         "date": "Sat, 26 Dec 2026 08:01:00 GMT"
       },
       {
-        "title": "Cristina Ferreira deixa Portugal e já está instalada num dos melhores hotéis do mundo onde a diária chega aos 4300 euros - Correio da Manhã",
-        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPajQ5ZHhwa0FWYjdTeEdlNnVrRzhmbHRybDFzZ0xpZ3ZhV0p4eTZfQW9lUnU5V1RIUGhyQ2h6UHhzeW9NdFVreGJVNWw3TDR1QmdnRnpLdEk3ZFRRTmRoODAwQVhBLUhqX2dtU3JDTFppUHVYa3E1RXJpZ1lfZU5MNjV3dmNLaWFrU1RQQ0VkVnQyMDR6UEM4N3lzWWdHMm4ycEszUHRkc2NFNFdDSzBEbUZjNWp0VzJhR0V3STAxVXo2TWpaOWxQc0pLeTctTy16X0tlSjBqeDRnUEZYODlXMGZRWmxoczNpaEprNktsSEF4d9IB7AFBVV95cUxQM1RNZk1CcXlVT1c4NFBwT2VPbFdlck5EdHgtMlo1Ynd3M2h4cDdkTDRUSXdMUk9UUWptZ0picGdSMGw1NWVURFdibk1SdkQwZmpaeGdtSml0UjIxYm9CblZxWmFYbjg4RmpfLTM4VHZDQWRXVEhQbWV3cnZSTER3MmNlRFhZTlhEWUVMU2xIVTQyLUpHYVJ4STN1YjlvVWVHX3BUVXNSdnNLMTBZT2ZRWUg0cHZnVzBtbDZiY3E2WmNPU3dEa1ZzY09tbVcyZ3VreFo0YjUzTm9SQlBCbUR4cG5SZVBSeFlvaGY1Zg?oc=5",
-        "source": "Correio da Manhã",
-        "date": "Sun, 27 Dec 2026 09:53:00 GMT"
+        "title": "Em Portugal, Katia Aveiro celebra o Natal ao lado dos três filhos: \"Deixa-me guardar isto para sempre\" - SIC",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPOGpKaGt1My1iOHNPSG1jTnBoZWxCUlF5Y2U3bTlyVWlJaVdjVFJ1WDY0RDFjV0JfeXp2TEZKV2RzZnlYZW5LUVc4WU8wSnRJbTRCclFMMUwtVmtzYlRwbzFwb2cwbEpfZVh2NktPeDlvS0VOQWNCMFpReWxSdEhvX2w1a0Mxb0ZNNzhIM3pKQnY4dTQ2aGI5S3dpSFEydkVNVzVnaVgyRlo1bUNQdzJ0Q2hqUmx2ZHI0YnZjVFA2c0x0M0lsZ3pzYUhtc2NNbVgxUUVQZjVpNW9NVXN1Mkxjd2ZHVlFOZw?oc=5",
+        "source": "SIC",
+        "date": "Sun, 27 Dec 2026 13:24:13 GMT"
       },
       {
         "title": "500 quilómetros: Portugal vai receber a maior corrida em trilhos de sempre - Diário de Notícias",
@@ -205,10 +205,40 @@
         "date": "Sat, 26 Dec 2026 12:49:08 GMT"
       },
       {
-        "title": "Acidente em Ourém faz um morto - CNN Portugal",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaEV5dDAybC1FT3BxNDZkLTdqSzdmWTNfZDgwWVJDakRaVWJEQlBFVkRqUF8tVjE3ai1mZmtJcjJjTmZsQ0ZKYlBzVFFBelVobnNCVmEyQ1VCTGZ6bk1EYU9OcmN5Sm12YUNqR2VxYTBOTkdPb3NPdF9oRjZfOUtGYk1tZG1uVXJucWF2MVZDLWdMTzZlcjNRdDNScjVyWUFPWkVuYVdrQTFfdXo1SnJ6UVJLMzRoRVZEZmJabzF5ZmRWb1Zy?oc=5",
+        "title": "Cristina Ferreira deixa Portugal e já está instalada num dos melhores hotéis do mundo onde a diária chega aos 4300 euros - Correio da Manhã",
+        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPajQ5ZHhwa0FWYjdTeEdlNnVrRzhmbHRybDFzZ0xpZ3ZhV0p4eTZfQW9lUnU5V1RIUGhyQ2h6UHhzeW9NdFVreGJVNWw3TDR1QmdnRnpLdEk3ZFRRTmRoODAwQVhBLUhqX2dtU3JDTFppUHVYa3E1RXJpZ1lfZU5MNjV3dmNLaWFrU1RQQ0VkVnQyMDR6UEM4N3lzWWdHMm4ycEszUHRkc2NFNFdDSzBEbUZjNWp0VzJhR0V3STAxVXo2TWpaOWxQc0pLeTctTy16X0tlSjBqeDRnUEZYODlXMGZRWmxoczNpaEprNktsSEF4d9IB7AFBVV95cUxQM1RNZk1CcXlVT1c4NFBwT2VPbFdlck5EdHgtMlo1Ynd3M2h4cDdkTDRUSXdMUk9UUWptZ0picGdSMGw1NWVURFdibk1SdkQwZmpaeGdtSml0UjIxYm9CblZxWmFYbjg4RmpfLTM4VHZDQWRXVEhQbWV3cnZSTER3MmNlRFhZTlhEWUVMU2xIVTQyLUpHYVJ4STN1YjlvVWVHX3BUVXNSdnNLMTBZT2ZRWUg0cHZnVzBtbDZiY3E2WmNPU3dEa1ZzY09tbVcyZ3VreFo0YjUzTm9SQlBCbUR4cG5SZVBSeFlvaGY1Zg?oc=5",
+        "source": "Correio da Manhã",
+        "date": "Sun, 27 Dec 2026 09:53:00 GMT"
+      },
+      {
+        "title": "Ao lado de João Monteiro, Cristina Ferreira está fora de Portugal... e nem tudo são rosas: \"Para mim, era impossível viver aqui\" - SELFIE",
+        "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPLTVybmhxWHUzeDhlYXZaZEc1N3JCV3dhbzVncy01WE81c0dfWGVTVFFUeUhYdGVPZ1Zaakx5NGFGWkNjNnE3OFpqaVJuYUdLbG51eVhVQ1RmZ0RMMUk4TmYyckhSbnh3T29KUlBtY1laSFFrYklPLVFxVlMzZ1VuQ25jU0RXOHdsWVB1V2h6ZUZNUHNhQTlzVU15REIxdVlrb0h5bGhUSWY1Qy1BTFdIbk9SQldWOWM2MkJSbm5wb3o0WDR3YmlfSHFKZ3Z2NXYxY0pTOFlKZGRSWElVUmRfZzlXOWlPZEpUNFdaS0FDRXIyeE0tUlJNeDFZMHl3RThsUmhCTmRNTEVELWdvaHJDY0RYTFFpQTlQRUN5eXVpeXNWdw?oc=5",
+        "source": "SELFIE",
+        "date": "Sun, 27 Dec 2026 14:07:49 GMT"
+      },
+      {
+        "title": "Muito longe de Portugal! Revelada primeira foto do destino de fim de ano de Cristina Ferreira e João Monteiro! - SELFIE",
+        "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQZ0FDMjYzaGJlMVRMV0t0ODZIYTBEQ01ITnBCTVhGWlVYakEzTDZvQmlrQm16RkxmaUVDV0FVWHpZY2hxQjcwZ2lVSU5ZdUQyQ25NRW81ZHNydXBGQ2dqYTJEU1dIcm1QYTV6cjNib1RfdDlOZW1aV3RPWE1xeWFiQ05RWDRmV3d4UThrb09VUGRkV3VkdXpvWlkwNzUycGhDY201YXNKanF2LWVidDZPT3VEaTcxaHU5ZmFmaUtzX3RhY0JxWUpiUGpqeFltUDRLbHZpcG01TFg0UGItLVNmV2FFSEFqMGtpUzhrUWZZXzVzbkJLNmI2T3RlM29kdnV3RW1lZzZkU01VbjNtZjRzRS1n?oc=5",
+        "source": "SELFIE",
+        "date": "Sat, 26 Dec 2026 20:42:05 GMT"
+      },
+      {
+        "title": "Comboio evacuado na Dinamarca devido a possível ameaça terrorista - CNN Portugal",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPS1I2Y1c1LUdKalVsaVc4elBrOEpqN05zdjNZeEpnRzRVdjhLSk1nYlAwS1p6UlZxVkFOU2pjeXNCSWhPX2JoUFhKX1lDNXlvWFhVVVpaNzR1N05RVl8xNEtNZW9wdE0wQzZpQnl1bTcxNnpkQTd5R2Q1S18tclF0TkJGVklkcHZIZ3lZcFdnaVFmSVlwU2xkbGNjQWZ6RUF5eUxvOWxjalNmb29HMkpycHhCcHNIWlNvVVpReEdyR3Q4RmZoVTV6VGJCMjVLbG9pLWJUbC16Z2c?oc=5",
         "source": "CNN Portugal",
-        "date": "Fri, 25 Dec 2026 19:26:00 GMT"
+        "date": "Fri, 25 Dec 2026 11:32:00 GMT"
+      },
+      {
+        "title": "Previsão a sete dias para Portugal: o modelo europeu prevê até 100 mm de chuva acumulada nalgumas zonas do Noroeste - Meteored Portugal",
+        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNYVg2Y3ZwYm44T0pVbzVka1NzeG1RWmxremtETjBoWTVxLXhBZGpHSjdiQlRONEFaZ2hKbzVlRXFtVHhRWW9tVVUxZEVYTG5EYzNOWTJlakhZWUcxRmRPbi1zU0xmN29GYkhUdWsxbTRkRDY4ZWtuQmYzVHFld3BmMkRkUkpxcl9SRlZlNkM5ejB0OWxKd2w1X0kteGFHSDRMUTd1OXVoRmE4YndlLXRSQVRGWTdoU1hWbUhWenhvR2J4SjFHVXk3cDM3TEU3TXd2WmZvVWxndHhiNnllMjJ1V3kyUk1VNVhxR0F6NDRrdw?oc=5",
+        "source": "Meteored Portugal",
+        "date": "Sun, 27 Dec 2026 13:31:06 GMT"
+      },
+      {
+        "title": "Indústria têxtil. Portugal recupera a fiação europeia do linho - RTP",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMkd5LXpCdC1fWUZIWUtBeENrYVl1S0hBUTNzdjVYRXdXTXFualdDdlJrenIwZkZkbnlDUW5JZWJqSS0xSjhwY2lUWXVXamdrVWMtZmt2MnowYl9WWWJVSUttdzFBZWRlc3padXU3WkdkLUpRWnpaR3h3N0tNR3hMZjFhQkVTRXk0VkNhZnJtQmNZbTUyZGFtei1QTHB2WlFzZUtKU2RxLWdnRzQ?oc=5",
+        "source": "RTP",
+        "date": "Sun, 27 Dec 2026 14:15:49 GMT"
       },
       {
         "title": "Há 61 anos, Portugal, Benfica e Eusébio recebiam notícia feliz - A Bola",
@@ -217,34 +247,16 @@
         "date": "Sun, 27 Dec 2026 13:41:00 GMT"
       },
       {
+        "title": "ECO da Semana: Inflação em Portugal, atas da Fed e Lituânia na presidência do Conselho da UE - ECO",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWXNlM1pkcnpTMjlLbXJXUHdVOXVmZlc5WkpKRW0wbE9pWDhuTC04UlFzcDFWYWFDWk9ER2VUX2lhNGc5VTZyYURPclo1SlZSa0szS25kTWZpckxKSlo5dWlpM3BFUHlGQWMwaWVRSEYyRUtxR2J5TFZiVHo4RlpPQzZqdWw4NWRoNnZNckRoRnN1SlRmTHZ4NzUwZERSRnR1V2E0dDZiRlctMmIxZl81ZXdkX21hSUEyclA2X3ZVbw?oc=5",
+        "source": "ECO",
+        "date": "Sun, 27 Dec 2026 17:47:45 GMT"
+      },
+      {
         "title": "IPMA prevê descida de temperaturas e chuva fraca para o fim de ano em Portugal - Expresso",
         "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcXI4d2YwU0RDOGc2ekMycnNzV3JLa3JjYUhLTTN0b19aWE9uZS01UUtUV2d3V3VjUDgtOUtnUWE3RWt3UDZsenl5WkZaVkVkME9yMTNLdlMwcGxNdmFXTnh3VWJsUHJfa3JwcWtacEpaX0hCbkV3UkxzcVQtenU4RkRYYkJHVVhkbUhKdzJuOFg1MHdiY2tJUk9jLVhYdWNpSUVMR2dPTUh0U0tjbzlrdFIzUjA5c1NQSl8wYlUxZGF3MS1IRzg0ZlQzNA?oc=5",
         "source": "Expresso",
         "date": "Sat, 26 Dec 2026 21:45:56 GMT"
-      },
-      {
-        "title": "Preço real das casas sobe 41,5% em Portugal em quatro anos - ECO",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaE42X3Q0Q1ZDRjEyR2hZcnFLLVVYdGhSY1JQNE42dDhSalMxY0UzUkNKTTlaMXpTb3V4Tjg2dFhqa3NfbnQtLXphTFhiZUliTVVlUDJwRFVPZ2FfWDVPeGNfY0ctRnNiYlEydjBaM09xWnFXRWFFNVZIX1MyZ2pFRnFuUy02MGZJVHBSOHBqcEd0UQ?oc=5",
-        "source": "ECO",
-        "date": "Sat, 26 Dec 2026 19:55:11 GMT"
-      },
-      {
-        "title": "Bom Dia Portugal Fim de Semana de 27 dez 2026 - RTP",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE11dHI3OFhIQl9DcHlFQlpMNmYyVjBJcHJBc2hlaGRpelRaWE5IaWkyNDdJODdQazNkdjFUVmFPcUpQeFI5NzNMN1dwWWxnRC02RFU3c2NieGgyLU92WjBUclZKSFFQakRmZ2VFY1lYQWRLcXFyRVBoZQ?oc=5",
-        "source": "RTP",
-        "date": "Sun, 27 Dec 2026 08:00:00 GMT"
-      },
-      {
-        "title": "Venda da TAP à Lufthansa, Estado na REN e Lego em Estarreja. Os negócios que marcaram o ano em Portugal - Jornal de Negócios",
-        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNMFJfQmJWT0JoY2pidFRxSy1xQ1Bjem4tZFRNTXhYYXc3c1hDdS0tYUM1OV9wWmlRS2lWUGc0NndyU0JtTklNOGdENkZZdFl3ZHdfSG1qLXNWS3A2T1BXTGRGNmNIWGpsR3Q2ZFpEVEtNUWYxWjFySS1SbThfVzNEc1pXTDQ3aTJqYlZPUXRjTVg1akF6NW56Z05GMUJnNF9jQVRFRzhWMGFzSXRSY1VMcU81MjlIRjJMaDBDdmVEODgyX3BqTlFSV3JlR3ZTUUZVUkhUT0hycFQxMVRQZllITHZENTc?oc=5",
-        "source": "Jornal de Negócios",
-        "date": "Sat, 26 Dec 2026 18:00:00 GMT"
-      },
-      {
-        "title": "Previsão a sete dias para Portugal: o modelo europeu prevê até 100 mm de chuva acumulada nalgumas zonas do Noroeste - Meteored Portugal",
-        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNYVg2Y3ZwYm44T0pVbzVka1NzeG1RWmxremtETjBoWTVxLXhBZGpHSjdiQlRONEFaZ2hKbzVlRXFtVHhRWW9tVVUxZEVYTG5EYzNOWTJlakhZWUcxRmRPbi1zU0xmN29GYkhUdWsxbTRkRDY4ZWtuQmYzVHFld3BmMkRkUkpxcl9SRlZlNkM5ejB0OWxKd2w1X0kteGFHSDRMUTd1OXVoRmE4YndlLXRSQVRGWTdoU1hWbUhWenhvR2J4SjFHVXk3cDM3TEU3TXd2WmZvVWxndHhiNnllMjJ1V3kyUk1VNVhxR0F6NDRrdw?oc=5",
-        "source": "Meteored Portugal",
-        "date": "Sun, 27 Dec 2026 13:31:06 GMT"
       },
       {
         "title": "Portugal perde até 30 mil imigrantes do subcontinente indiano para vizinhos europeus - Público",
@@ -259,22 +271,10 @@
         "date": "Sun, 27 Dec 2026 16:19:15 GMT"
       },
       {
-        "title": "Vídeo - LIGA PORTUGAL MEU SUPER 2026/27 - II Liga (16ªJ): Resumo AFS 2-3 FC Porto B - Sport TV",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR1dXVTMzX3Y4U0NJNWRSOUY1QTJSTDNMUk1ZajdCcXJCeVVjcDBKVWlndWJSdjJVYlZFazg3bmgtLTFaTEhWcEgyaTlpU09HeVU0QXNTQXZkYS00S1JPeFdYaVpBcmROTzZPUzVsdlZ4YnJmeGZ1QTlaemduT09Id1lsY3FsTnZFajR6VnFPbzR0bjBKZHhERnVCajhGV3NkNXFz?oc=5",
+        "title": "Vídeo - LIGA PORTUGAL MEU SUPER 2026/27 - Felgueiras, Flash Interview, Lucas Duarte - Sport TV",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT011TF93N2tTUzBwX2JkeXhpWjQ0Ny1IRllkUTJBSDZlT1NIUlFmMGV5Z0JNNUItMHBHZW13VkYxdDZzdUZ5U0ZQZ0FPLXMwZFdKei1kXzhGX2lFd0pkTFlyY0E1dWYxS29IbEJXYll5SnpYdHI2cDFqRE5hNEN1dzd6Uk9CRzN1NGtfVE5aRDM1b3ZjTjBCWE9Sek54TXRwN19Hbg?oc=5",
         "source": "Sport TV",
-        "date": "Sun, 27 Dec 2026 16:27:01 GMT"
-      },
-      {
-        "title": "Primeiro-Ministro destaca mérito e alma portuguesa na mensagem de Natal - XXV Governo Constitucional",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRkg1UWpWUnMya3FxSEZCOVNUbjRQV2ZoUjJTSEVjYUNTRmNOTEcxcGdfRkJrRXd3Q3NreUhleWE5aFlXMWYxWURZLTUxaDdRcHZ1dmNvTVcxVi1PdllHSDY4ZHNGWTZBRWd1czEtYkdFaF8zU0tBdGRqaEZvZ25UYXdGaDJZV01wUTRlbkRqaWluOUp2Y2ZvWEE1SVY1TVF5bkVEZ1RxWGg3WThnQlpnZ2JsazNHM2hNeFQ4WTB3?oc=5",
-        "source": "XXV Governo Constitucional",
-        "date": "Fri, 25 Dec 2026 21:10:00 GMT"
-      },
-      {
-        "title": "Indústria têxtil. Portugal recupera a fiação europeia do linho - RTP",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMkd5LXpCdC1fWUZIWUtBeENrYVl1S0hBUTNzdjVYRXdXTXFualdDdlJrenIwZkZkbnlDUW5JZWJqSS0xSjhwY2lUWXVXamdrVWMtZmt2MnowYl9WWWJVSUttdzFBZWRlc3padXU3WkdkLUpRWnpaR3h3N0tNR3hMZjFhQkVTRXk0VkNhZnJtQmNZbTUyZGFtei1QTHB2WlFzZUtKU2RxLWdnRzQ?oc=5",
-        "source": "RTP",
-        "date": "Sun, 27 Dec 2026 14:15:49 GMT"
+        "date": "Sun, 27 Dec 2026 20:22:50 GMT"
       }
     ],
     "economy": [
@@ -289,6 +289,12 @@
         "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZlY5QjhOd3VCNU15dXBRVVhTcVlqc3otandCZTNhQ0NCWE11SThZMlhUQ05ZcE1vekpfaTE0MDhYQ3BpT1hlY3pMWFZtNmJRNzVMQlJWYkdSX2lZVWFoTDRKSl9uakZpTXNiODhKS0Vfd2xQTXQ0dkpqQjUwd0hoT01xZmdkM1Y4RHd0VjNqRTNTWGlaZkdNZ3gxVUhETEhBdHhJcE9yMGowWEVsRzU0V3JfazQ0dHE3R19fRmp3bFE2empuUHhPNjBETjR0TTMyRkI5bnR6aDQwZno1VnpZ?oc=5",
         "source": "TradingView",
         "date": "Tue, 26 May 2026 07:00:00 GMT"
+      },
+      {
+        "title": "Mideast crisis 'largest threat' to energy security ever: IEA - AFP.com",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1CNWNOMlhrWE5pMkxqbTByS01tZzRqVVBRRmZCM1VCc0VwLXdiTi1JQ1l2TTg0dXpBSnhjSkkzMlFsaFFsWi05akxySQ?oc=5",
+        "source": "AFP.com",
+        "date": "Fri, 04 Dec 2026 12:46:10 GMT"
       },
       {
         "title": "In Santa Marta, scientists show that overcoming oil is inevitable - InfoAmazonia",
@@ -361,12 +367,6 @@
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ienU0d3htcEtxTWxHQTBFMjR2MFhOeVBaOU11LVlyb2VkSy10MWtIOV9oTl9yWjNLNURybmgzVWQ2Y0tMTnBrZGFnZEdHOWFWekVNWG8yWW56eHpkcnBZakxUUS1HaUE?oc=5",
         "source": "Business Wire",
         "date": "Tue, 20 Oct 2026 07:00:00 GMT"
-      },
-      {
-        "title": "Integrating energy justice and economic realities through insights on energy expenditures, inequality, and renewable energy attitudes - Nature",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yUC12UVRCZWQwX3JkVmtsYUhieWZLS254QUNQaU96TDljTS1YNzdQMUtxTFRINFFndU1KSklPcVpCOTBvd0U5VXBNVmJ0T1liZGtuR3lkek9FWGlBcnNj?oc=5",
-        "source": "Nature",
-        "date": "Fri, 25 Jul 2025 07:00:00 GMT"
       }
     ]
   }
